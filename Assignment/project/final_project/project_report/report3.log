@@ -1,0 +1,3276 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2022/dev/Debian) (preloaded format=pdflatex 2024.3.17)  2 MAY 2024 20:45
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**/home/parth/Work/All_Data/university/IoT_ECEN5823/Assignment/project/final_project/project_report/report3.tex
+(/home/parth/Work/All_Data/university/IoT_ECEN5823/Assignment/project/final_project/project_report/report3.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-01-21> (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo
+File: size11.clo 2021/10/04 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count185
+\c@section=\count186
+\c@subsection=\count187
+\c@subsubsection=\count188
+\c@paragraph=\count189
+\c@subparagraph=\count190
+\c@figure=\count191
+\c@table=\count192
+\abovecaptionskip=\skip47
+\belowcaptionskip=\skip48
+\bibindent=\dimen138
+) (./settings/packages.tex (/usr/share/texlive/texmf-dist/tex/latex/blindtext/blindtext.sty
+Package: blindtext 2012/01/06 V2.0 blindtext-Package
+ (/usr/share/texlive/texmf-dist/tex/latex/tools/xspace.sty
+Package: xspace 2014/10/28 v1.13 Space after command names (DPC,MH)
+)
+\c@blindtext=\count193
+\c@Blindtext=\count194
+\c@blind@countparstart=\count195
+\blind@countxx=\count196
+\blindtext@numBlindtext=\count197
+\blind@countyy=\count198
+\c@blindlist=\count199
+\c@blindlistlevel=\count266
+\c@blindlist@level=\count267
+\blind@listitem=\count268
+\c@blind@listcount=\count269
+\c@blind@levelcount=\count270
+\blind@mathformula=\count271
+\blind@Mathformula=\count272
+\c@blind@randomcount=\count273
+\c@blind@randommax=\count274
+\c@blind@pangramcount=\count275
+\c@blind@pangrammax=\count276
+) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2021/10/15 v2.17l AMS math features
+\@mathmargin=\skip49
+
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+ (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks16
+\ex@=\dimen139
+)) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen140
+) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2021/08/26 v2.02 operator names
+)
+\inf@bad=\count277
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count278
+\leftroot@=\count279
+LaTeX Info: Redefining \overline on input line 399.
+\classnum@=\count280
+\DOTSCASE@=\count281
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box50
+\strutbox@=\box51
+\big@size=\dimen141
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count282
+\c@MaxMatrixCols=\count283
+\dotsspace@=\muskip16
+\c@parentequation=\count284
+\dspbrk@lvl=\count285
+\tag@help=\toks17
+\row@=\count286
+\column@=\count287
+\maxfields@=\count288
+\andhelp@=\toks18
+\eqnshift@=\dimen142
+\alignsep@=\dimen143
+\tagshift@=\dimen144
+\tagwidth@=\dimen145
+\totwidth@=\dimen146
+\lineht@=\dimen147
+\@envbody=\toks19
+\multlinegap=\skip50
+\multlinetaggap=\skip51
+\mathdisplay@stack=\toks20
+LaTeX Info: Redefining \[ on input line 2938.
+LaTeX Info: Redefining \] on input line 2939.
+) (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2021-06-07 v7.00m Hypertext links for LaTeX
+ (/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2020-05-10 v1.25 LaTeX kernel commands for general use (HO)
+) (/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2020/03/06 v1.0d TeX engine tests
+) (/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+ (/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
+\KV@toks@=\toks21
+) (/usr/share/texlive/texmf-dist/tex/generic/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2019/12/15 v1.18 Key value parser (HO)
+) (/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+) (/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (/usr/share/texlive/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty
+Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
+) (/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+) (/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2020-10-07 v3.14 Key value format for package options (HO)
+)
+\@linkdim=\dimen148
+\Hy@linkcounter=\count289
+\Hy@pagecounter=\count290
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2021-06-07 v7.00m Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref-langpatches.def
+File: hyperref-langpatches.def 2021-06-07 v7.00m Hyperref: patches for babel languages
+) (/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+) (/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+)
+\Hy@SavedSpaceFactor=\count291
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2021-06-07 v7.00m Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 4073.
+Package hyperref Info: Option `breaklinks' set `true' on input line 4073.
+Package hyperref Info: Hyper figures OFF on input line 4192.
+Package hyperref Info: Link nesting OFF on input line 4197.
+Package hyperref Info: Hyper index ON on input line 4200.
+Package hyperref Info: Plain pages OFF on input line 4207.
+Package hyperref Info: Backreferencing OFF on input line 4212.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4445.
+\c@Hy@tempcnt=\count292
+ (/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4804.
+\XeTeXLinkMargin=\dimen149
+ (/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
+))
+\Fld@menulength=\count293
+\Field@Width=\dimen150
+\Fld@charsize=\dimen151
+Package hyperref Info: Hyper figures OFF on input line 6076.
+Package hyperref Info: Link nesting OFF on input line 6081.
+Package hyperref Info: Hyper index ON on input line 6084.
+Package hyperref Info: backreferencing OFF on input line 6091.
+Package hyperref Info: Link coloring ON on input line 6094.
+Package hyperref Info: Link coloring with OCG OFF on input line 6101.
+Package hyperref Info: PDF/A mode OFF on input line 6106.
+LaTeX Info: Redefining \ref on input line 6146.
+LaTeX Info: Redefining \pageref on input line 6150.
+ (/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count294
+\c@Item=\count295
+\c@Hfootnote=\count296
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+File: hpdftex.def 2021-06-07 v7.00m Hyperref driver for pdfTeX
+ (/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend package
+with kernel methods
+)
+\Fld@listcount=\count297
+\c@bookmark@seq@number=\count298
+ (/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2019/12/05 v1.9 Rerun checks for auxiliary files (HO)
+ (/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 286.
+)
+\Hy@SectionHShift=\skip52
+) (/usr/share/texlive/texmf-dist/tex/latex/breakurl/breakurl.sty
+Package: breakurl 2013/04/10 v1.40 Breakable hyperref URLs
+ (/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2020/11/20 v2.8 package option processing (HA)
+ (/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex (/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+\XKV@toks=\toks22
+\XKV@tempa@toks=\toks23
+)
+\XKV@depth=\count299
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+)) (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifpdf.sty
+Package: ifpdf 2019/10/25 v3.4 ifpdf legacy package. Use iftex instead.
+)
+
+Package breakurl Warning: You are using breakurl while processing via pdflatex.
+(breakurl)                \burl will be just a synonym of \url.
+(breakurl)                 on input line 48.
+
+) (/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2021/10/31 v2.13 LaTeX color extensions (UK)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 227.
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2020/10/05 v1.2a Graphics/color driver for pdftex
+)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1352.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1356.
+Package xcolor Info: Model `RGB' extended on input line 1368.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1370.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1371.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1372.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1373.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1374.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1375.
+) (/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty
+Package: natbib 2010/09/13 8.31b (PWD, AO)
+\bibhang=\skip53
+\bibsep=\skip54
+LaTeX Info: Redefining \cite on input line 694.
+\c@NAT@ctr=\count300
+) (/usr/share/texlive/texmf-dist/tex/latex/tocbibind/tocbibind.sty
+Package: tocbibind 2010/10/13 v1.5k extra ToC listings
+Package tocbibind Info: The document has section divisions on input line 50.
+
+
+Package tocbibind Note: Using section or other style headings.
+
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2021/03/04 v1.4d Standard LaTeX Graphics (DPC,SPQR)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+)
+\Gin@req@height=\dimen152
+\Gin@req@width=\dimen153
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2021-09-01 v4.17 Multi-page Table package (DPC)
+\LTleft=\skip55
+\LTright=\skip56
+\LTpre=\skip57
+\LTpost=\skip58
+\LTchunksize=\count301
+\LTcapwidth=\dimen154
+\LT@head=\box52
+\LT@firsthead=\box53
+\LT@foot=\box54
+\LT@lastfoot=\box55
+\LT@gbox=\box56
+\LT@cols=\count302
+\LT@rows=\count303
+\c@LT@tables=\count304
+\c@LT@chunks=\count305
+\LT@p@ftn=\toks24
+) (/usr/share/texlive/texmf-dist/tex/latex/multirow/bigstrut.sty
+Package: bigstrut 2021/03/15 v2.8 Provide larger struts in tabulars
+\bigstrutjot=\dimen155
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/enumerate.sty
+Package: enumerate 2015/07/23 v3.00 enumerate extensions (DPC)
+\@enLab=\toks25
+) (/usr/share/texlive/texmf-dist/tex/latex/base/makeidx.sty
+Package: makeidx 2021/10/04 v1.0m Standard LaTeX package
+)
+\@indexfile=\write3
+\openout3 = `report3.idx'.
+
+
+Writing index file report3.idx
+(/usr/share/texlive/texmf-dist/tex/latex/was/gensymb.sty
+Package: gensymb 2003/07/02 v1.0 (WaS)
+) (/usr/share/texlive/texmf-dist/tex/latex/psfrag/psfrag.sty
+Package: psfrag 1998/04/11 v3.04 PSfrag (MCG)
+\pfg@pcount=\count306
+\pfg@scount=\count307
+\pfg@temp=\write4
+) (/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty
+Package: multirow 2021/03/15 v2.8 Span multiple rows of a table
+\multirow@colwidth=\skip59
+\multirow@cntb=\count308
+\multirow@dima=\skip60
+)) (/usr/share/texlive/texmf-dist/tex/latex/subfigure/subfigure.sty
+Package: subfigure 2002/03/15 v2.1.5 subfigure package
+\subfigtopskip=\skip61
+\subfigcapskip=\skip62
+\subfigcaptopadj=\dimen156
+\subfigbottomskip=\skip63
+\subfigcapmargin=\dimen157
+\subfiglabelskip=\skip64
+\c@subfigure=\count309
+\c@lofdepth=\count310
+\c@subtable=\count311
+\c@lotdepth=\count312
+
+****************************************
+* Local config file subfigure.cfg used *
+****************************************
+(/usr/share/texlive/texmf-dist/tex/latex/subfigure/subfigure.cfg)
+\subfig@top=\skip65
+\subfig@bottom=\skip66
+) (./settings/page.tex (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+ (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count313
+\Gm@cntv=\count314
+\c@Gm@tempcnt=\count315
+\Gm@bindingoffset=\dimen158
+\Gm@wd@mp=\dimen159
+\Gm@odd@mp=\dimen160
+\Gm@even@mp=\dimen161
+\Gm@layoutwidth=\dimen162
+\Gm@layoutheight=\dimen163
+\Gm@layouthoffset=\dimen164
+\Gm@layoutvoffset=\dimen165
+\Gm@dimlist=\toks26
+)) (/usr/share/texlive/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+Package: fancyhdr 2021/01/28 v4.0.1 Extensive control of page headers and footers
+\f@nch@headwidth=\skip67
+\f@nch@O@elh=\skip68
+\f@nch@O@erh=\skip69
+\f@nch@O@olh=\skip70
+\f@nch@O@orh=\skip71
+\f@nch@O@elf=\skip72
+\f@nch@O@erf=\skip73
+\f@nch@O@olf=\skip74
+\f@nch@O@orf=\skip75
+) (./settings/macros.tex) (/usr/share/texlive/texmf-dist/tex/latex/matlab-prettifier/matlab-prettifier.sty
+Package: matlab-prettifier 2014/06/19 v0.3 A package for prettyprinting Matlab source code
+ (/usr/share/texlive/texmf-dist/tex/latex/base/textcomp.sty
+Package: textcomp 2020/02/02 v2.0n Standard LaTeX package
+) (/usr/share/texlive/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count316
+\lst@gtempboxa=\box57
+\lst@token=\toks27
+\lst@length=\count317
+\lst@currlwidth=\dimen166
+\lst@column=\count318
+\lst@pos=\count319
+\lst@lostspace=\dimen167
+\lst@width=\dimen168
+\lst@newlines=\count320
+\lst@lineno=\count321
+\lst@maxwidth=\dimen169
+ (/usr/share/texlive/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2020/03/24 1.8d (Carsten Heinz)
+\c@lstnumber=\count322
+\lst@skipnumbers=\count323
+\lst@framebox=\box58
+) (/usr/share/texlive/texmf-dist/tex/latex/listings/listings.cfg
+File: listings.cfg 2020/03/24 1.8d listings configuration
+))
+Package: listings 2020/03/24 1.8d (Carsten Heinz)
+\netBracketCount@mlpr=\count324
+\blkLvl@mlpr=\count325
+\blkLvlAtClassdef@mlpr=\count326
+\emHeight@mlpr=\skip76
+\jayDepth@mlpr=\skip77
+\sectionRuleOffset@mlpr=\skip78
+\toks@mlpr=\toks28
+) (/usr/share/texlive/texmf-dist/tex/latex/physics/physics.sty
+Package: physics 
+ (/usr/share/texlive/texmf-dist/tex/latex/l3packages/xparse/xparse.sty (/usr/share/texlive/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2022-01-21 L3 programming layer (loader) 
+ (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2022-01-12 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count327
+\l__pdf_internal_box=\box59
+))
+Package: xparse 2022-01-12 L3 Experimental document command parser
+)) (/usr/share/texlive/texmf-dist/tex/latex/pdfpages/pdfpages.sty
+Package: pdfpages 2022/01/29 v0.5u Insert pages of external PDF documents (AM)
+ (/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2020/11/24 v1.1c Standard LaTeX ifthen package (DPC)
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2017/05/25 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count328
+\calc@Bcount=\count329
+\calc@Adimen=\dimen170
+\calc@Bdimen=\dimen171
+\calc@Askip=\skip79
+\calc@Bskip=\skip80
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count330
+\calc@Cskip=\skip81
+) (/usr/share/texlive/texmf-dist/tex/latex/eso-pic/eso-pic.sty
+Package: eso-pic 2020/10/14 v3.0a eso-pic (RN)
+\ESO@tempdima=\dimen172
+\ESO@tempdimb=\dimen173
+)
+\AM@pagewidth=\dimen174
+\AM@pageheight=\dimen175
+\AM@fboxrule=\dimen176
+ (/usr/share/texlive/texmf-dist/tex/latex/pdfpages/pppdftex.def
+File: pppdftex.def 2022/01/29 v0.5u Pdfpages driver for pdfTeX (AM)
+)
+\pdfpages@includegraphics@status=\count331
+\AM@pagebox=\box60
+\AM@global@opts=\toks29
+\AM@pagecnt=\count332
+\AM@toc@title=\toks30
+\c@AM@survey=\count333
+\AM@templatesizebox=\box61
+) (/usr/share/texlive/texmf-dist/tex/latex/appendix/appendix.sty
+Package: appendix 2020/02/08 v1.2c extra appendix facilities
+\c@@pps=\count334
+\c@@ppsavesec=\count335
+\c@@ppsaveapp=\count336
+) (/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count337
+\float@exts=\toks31
+\float@box=\box62
+\@float@everytoks=\toks32
+\@floatcapt=\box63
+) (/usr/share/texlive/texmf-dist/tex/latex/psnfss/pifont.sty
+Package: pifont 2020/03/25 PSNFSS-v9.3 Pi font support (SPQR) 
+LaTeX Font Info:    Trying to load font information for U+pzd on input line 63.
+ (/usr/share/texlive/texmf-dist/tex/latex/psnfss/upzd.fd
+File: upzd.fd 2001/06/04 font definitions for U/pzd.
+)
+LaTeX Font Info:    Trying to load font information for U+psy on input line 64.
+ (/usr/share/texlive/texmf-dist/tex/latex/psnfss/upsy.fd
+File: upsy.fd 2001/06/04 font definitions for U/psy.
+)) (/usr/share/texlive/texmf-dist/tex/latex/scalerel/scalerel.sty
+Package: scalerel 2016/12/29 v1.8 Routines for constrained scaling and stretching of objects, relative to a reference object or in absolute terms
+ (/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count338
+)
+\thesrwidth=\skip82
+\thesrheight=\skip83
+\srblobheight=\skip84
+\srblobdepth=\skip85
+\mnxsrwidth=\skip86
+\LMex=\skip87
+\LMpt=\skip88
+) (./report3.aux
+
+LaTeX Warning: Label `idealbpfilter' multiply defined.
+
+
+LaTeX Warning: Label `idealbpfilter' multiply defined.
+
+
+LaTeX Warning: Label `idealbpfilter' multiply defined.
+
+
+LaTeX Warning: Label `idealbpfilter' multiply defined.
+
+
+LaTeX Warning: Label `idealbpfilter' multiply defined.
+
+
+LaTeX Warning: Label `tab:schedule' multiply defined.
+
+
+LaTeX Warning: Label `tab:schedule' multiply defined.
+
+
+LaTeX Warning: Label `tab:schedule' multiply defined.
+
+)
+\openout1 = `report3.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 52.
+LaTeX Font Info:    ... okay on input line 52.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 52.
+LaTeX Font Info:    ... okay on input line 52.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 52.
+LaTeX Font Info:    ... okay on input line 52.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 52.
+LaTeX Font Info:    ... okay on input line 52.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 52.
+LaTeX Font Info:    ... okay on input line 52.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 52.
+LaTeX Font Info:    ... okay on input line 52.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 52.
+LaTeX Font Info:    ... okay on input line 52.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 52.
+LaTeX Font Info:    ... okay on input line 52.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 52.
+LaTeX Font Info:    ... okay on input line 52.
+Package hyperref Info: Link coloring ON on input line 52.
+ (/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
+ (/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count339
+)
+LaTeX Info: Redefining \ref on input line 52.
+LaTeX Info: Redefining \pageref on input line 52.
+LaTeX Info: Redefining \nameref on input line 52.
+ (./report3.out) (./report3.out)
+\@outlinefile=\write5
+\openout5 = `report3.out'.
+
+ (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count340
+\scratchdimen=\dimen177
+\scratchbox=\box64
+\nofMPsegments=\count341
+\nofMParguments=\count342
+\everyMPshowfont=\toks33
+\MPscratchCnt=\count343
+\MPscratchDim=\dimen178
+\MPnumerator=\count344
+\makeMPintoPDFobject=\count345
+\everyMPtoPDFconversion=\toks34
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+\symgns@font=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `gns@font' in version `bold'
+(Font)                  TS1/cmr/m/n --> TS1/cmr/b/n on input line 52.
+Package gensymb Info: Math companion symbols declared on input line 52.
+LaTeX Info: Redefining \degree on input line 52.
+LaTeX Info: Redefining \celsius on input line 52.
+Package gensymb Info: Using text companion symbols for \degree, \celsius and \perthousand on input line 52.
+LaTeX Info: Redefining \ohm on input line 52.
+Package gensymb Info: Using \textohm for \ohm on input line 52.
+Package gensymb Info: Using \textmu for \micro on input line 52.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(42.67912pt, 512.14963pt, 42.67912pt)
+* v-part:(T,H,B)=(56.9055pt, 731.23584pt, 56.9055pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=512.14963pt
+* \textheight=731.23584pt
+* \oddsidemargin=-29.59087pt
+* \evensidemargin=-29.59087pt
+* \topmargin=-52.36449pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=11.0pt
+* \footskip=30.0pt
+* \marginparwidth=50.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+\c@lstlisting=\count346
+(/usr/share/texlive/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+Package: pdflscape 2019/12/05 v0.12 Display of landscape pages in PDF (HO)
+ (/usr/share/texlive/texmf-dist/tex/latex/graphics/lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+) (./content/title_page.tex
+<figures/cu.png, id=245, 562.1pt x 401.5pt>
+File: figures/cu.png Graphic file (type png)
+<use figures/cu.png>
+Package pdftex.def Info: figures/cu.png  used on input line 10.
+(pdftex.def)             Requested size: 153.64644pt x 109.74812pt.
+ [1
+Non-PDF special ignored!
+<special> header=psfrag.pro
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map} <./figures/cu.png>]) (./report3.toc
+LaTeX Font Info:    Trying to load font information for U+msa on input line 4.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 4.
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.50 ...Low power performance}{55}{subsection.4.4}
+                                                  % [1])
+\tf@toc=\write6
+\openout6 = `report3.toc'.
+
+ (./report3.lof [2])
+\tf@lof=\write7
+\openout7 = `report3.lof'.
+
+ (./report3.lot)
+\tf@lot=\write8
+\openout8 = `report3.lot'.
+
+ [3]
+Underfull \hbox (badness 10000) in paragraph at lines 73--74
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 73--74
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 95--96
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 95--96
+
+ []
+
+
+Underfull \hbox (badness 1400) in paragraph at lines 105--106
+[]\OT1/cmr/m/n/10.95 The Gecko board server shall im-ple-ment and ad-ver-tise a cus-tom GATT ser-vice for RFID
+ []
+
+[4]
+Underfull \hbox (badness 10000) in paragraph at lines 141--142
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 141--142
+
+ []
+
+[5]
+Underfull \hbox (badness 10000) in paragraph at lines 147--148
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 147--148
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 163--171
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 171--179
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 179--187
+
+ []
+
+[6]
+Underfull \hbox (badness 10000) in paragraph at lines 219--227
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 227--235
+
+ []
+
+[7]
+Underfull \hbox (badness 10000) in paragraph at lines 240--243
+
+ []
+
+[8]
+Underfull \hbox (badness 10000) in paragraph at lines 259--261
+
+ []
+
+<figures/hwblcodiagram.png, id=502, 554.07pt x 694.595pt>
+File: figures/hwblcodiagram.png Graphic file (type png)
+<use figures/hwblcodiagram.png>
+Package pdftex.def Info: figures/hwblcodiagram.png  used on input line 264.
+(pdftex.def)             Requested size: 332.44456pt x 416.76022pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 270--271
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 270--271
+
+ []
+
+[9pdfTeX warning (ext4): destination with the same identifier (name{figure.1}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.273 
+       <./figures/hwblcodiagram.png>]
+<figures/sw_block_diagram_client.png, id=507, 1319.93124pt x 814.04124pt>
+File: figures/sw_block_diagram_client.png Graphic file (type png)
+<use figures/sw_block_diagram_client.png>
+Package pdftex.def Info: figures/sw_block_diagram_client.png  used on input line 276.
+(pdftex.def)             Requested size: 501.57909pt x 309.33888pt.
+<figures/swblockdiagram_server.png, id=508, 1324.95pt x 631.35875pt>
+File: figures/swblockdiagram_server.png Graphic file (type png)
+<use figures/swblockdiagram_server.png>
+Package pdftex.def Info: figures/swblockdiagram_server.png  used on input line 283.
+(pdftex.def)             Requested size: 503.48624pt x 239.91881pt.
+ [10pdfTeX warning (ext4): destination with the same identifier (name{figure.2}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.287 
+       <./figures/sw_block_diagram_client.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 289--290
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 289--290
+
+ []
+
+<figures/energymode.png, id=513, 1165.35374pt x 516.93124pt>
+File: figures/energymode.png Graphic file (type png)
+<use figures/energymode.png>
+Package pdftex.def Info: figures/energymode.png  used on input line 295.
+(pdftex.def)             Requested size: 372.92082pt x 165.42137pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 301--304
+
+ []
+
+[11pdfTeX warning (ext4): destination with the same identifier (name{figure.3}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.311         \item T
+                     he PB0 button is used to confirm the bonding process on...pdfTeX warning (ext4): destination with the same identifier (name{figure.4}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.311         \item T
+                     he PB0 button is used to confirm the bonding process on... <./figures/swblockdiagram_server.png> <./figures/energymode.png>]
+<figures/LCD.png, id=519, 1141.26375pt x 482.80376pt>
+File: figures/LCD.png Graphic file (type png)
+<use figures/LCD.png>
+Package pdftex.def Info: figures/LCD.png  used on input line 350.
+(pdftex.def)             Requested size: 365.21187pt x 154.50035pt.
+ [12]
+<figures/subsystem.png, id=539, 975.645pt x 898.35625pt>
+File: figures/subsystem.png Graphic file (type png)
+<use figures/subsystem.png>
+Package pdftex.def Info: figures/subsystem.png  used on input line 370.
+(pdftex.def)             Requested size: 409.76811pt x 377.30705pt.
+ [13pdfTeX warning (ext4): destination with the same identifier (name{figure.5}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.374 
+       <./figures/LCD.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 377--378
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 377--378
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 385--385
+[]\OT1/cmr/bx/n/10.95 Test
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 386--386
+[]\OT1/cmr/m/n/10.95 Unit
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 386--386
+[]\OT1/cmr/m/n/10.95 Verify the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 386--386
+\OT1/cmr/m/n/10.95 the MFRC522
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 386--386
+\OT1/cmr/m/n/10.95 RFID reader
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 387--387
+\OT1/cmr/m/n/10.95 en-coder in-put
+ []
+
+
+Underfull \hbox (badness 1668) in paragraph at lines 387--387
+[]\OT1/cmr/m/n/10.95 Rotary en-coder in-put is
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 388--388
+[]\OT1/cmr/m/n/10.95 Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 388--388
+[]\OT1/cmr/m/n/10.95 Validate the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 388--388
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 388--388
+\OT1/cmr/m/n/10.95 of Huff-man
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 388--388
+\OT1/cmr/m/n/10.95 en-cod-ing and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 388--388
+[]\OT1/cmr/m/n/10.95 Authentication data is
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 388--388
+\OT1/cmr/m/n/10.95 suc-cess-fully com-pressed
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 388--388
+\OT1/cmr/m/n/10.95 on the server and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 388--388
+\OT1/cmr/m/n/10.95 de-com-pressed on the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 388--388
+[]\OT1/cmr/m/n/10.95 Compressed data is
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+[]\OT1/cmr/m/n/10.95 BLE
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+[]\OT1/cmr/m/n/10.95 Test the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\OT1/cmr/m/n/10.95 es-tab-lish-ment
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\OT1/cmr/m/n/10.95 of a se-cure
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\OT1/cmr/m/n/10.95 be-tween the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\OT1/cmr/m/n/10.95 server and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+[]\OT1/cmr/m/n/10.95 BLE con-nec-tion is
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\OT1/cmr/m/n/10.95 suc-cess-fully es-tab-lished
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+\OT1/cmr/m/n/10.95 us-ing bond-ing and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 389--389
+[]\OT1/cmr/m/n/10.95 Secure BLE con-nec-tion
+ []
+
+
+Underfull \hbox (badness 1852) in paragraph at lines 389--389
+\OT1/cmr/m/n/10.95 is achieved and data is
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 390--390
+[]\OT1/cmr/m/n/10.95 Energy
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 390--390
+[]\OT1/cmr/m/n/10.95 Verify the
+ []
+
+
+Underfull \hbox (badness 6348) in paragraph at lines 390--390
+\OT1/cmr/m/n/10.95 server's abil-ity
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 390--390
+\OT1/cmr/m/n/10.95 to en-ter and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 390--390
+[]\OT1/cmr/m/n/10.95 Energy con-sump-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 390--390
+\OT1/cmr/m/n/10.95 is min-i-mized while
+ []
+
+
+Overfull \hbox (1.7374pt too wide) in paragraph at lines 391--391
+[]\OT1/cmr/m/n/10.95 Integration
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 391--391
+[]\OT1/cmr/m/n/10.95 RFID Reader
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 391--391
+[]\OT1/cmr/m/n/10.95 Test the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 391--391
+\OT1/cmr/m/n/10.95 in-te-gra-tion of
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 391--391
+\OT1/cmr/m/n/10.95 the MFRC522
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 391--391
+\OT1/cmr/m/n/10.95 RFID reader
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 391--391
+\OT1/cmr/m/n/10.95 and reads RFID tags
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 392--392
+[]\OT1/cmr/m/n/10.95 Verify the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 392--392
+\OT1/cmr/m/n/10.95 in-te-gra-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 392--392
+\OT1/cmr/m/n/10.95 of the ro-tary
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 392--392
+\OT1/cmr/m/n/10.95 en-coder with
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 392--392
+\OT1/cmr/m/n/10.95 the server
+ []
+
+
+Underfull \hbox (badness 1701) in paragraph at lines 392--392
+\OT1/cmr/m/n/10.95 and cap-tures user in-put
+ []
+
+
+Underfull \hbox (badness 3623) in paragraph at lines 392--392
+\OT1/cmr/m/n/10.95 ac-cu-rately cap-tured and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 393--393
+[]\OT1/cmr/m/n/10.95 Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 393--393
+\OT1/cmr/m/n/10.95 Com-pres-sion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 393--393
+[]\OT1/cmr/m/n/10.95 Test the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 393--393
+\OT1/cmr/m/n/10.95 in-te-gra-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 393--393
+\OT1/cmr/m/n/10.95 of Huff-man
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 393--393
+\OT1/cmr/m/n/10.95 en-cod-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 393--393
+\OT1/cmr/m/n/10.95 and de-cod-ing
+ []
+
+
+Underfull \hbox (badness 2707) in paragraph at lines 393--393
+\OT1/cmr/m/n/10.95 with the BLE
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 393--393
+[]\OT1/cmr/m/n/10.95 Authentication data is
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 393--393
+\OT1/cmr/m/n/10.95 suc-cess-fully com-pressed,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 393--393
+\OT1/cmr/m/n/10.95 trans-mit-ted over BLE,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 393--393
+[]\OT1/cmr/m/n/10.95 Compressed data is
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 393--393
+\OT1/cmr/m/n/10.95 cor-rectly trans-mit-ted
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 394--394
+[]\OT1/cmr/m/n/10.95 User In-ter-face
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 394--394
+[]\OT1/cmr/m/n/10.95 Validate the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 394--394
+\OT1/cmr/m/n/10.95 in-te-gra-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 394--394
+\OT1/cmr/m/n/10.95 of the LCD
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 394--394
+\OT1/cmr/m/n/10.95 in-ter-faces and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 394--394
+\OT1/cmr/m/n/10.95 with the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 394--394
+\OT1/cmr/m/n/10.95 au-then-ti-ca-tion
+ []
+
+
+Underfull \hbox (badness 6252) in paragraph at lines 394--394
+\OT1/cmr/m/n/10.95 cor-rect in-for-ma-tion and
+ []
+
+
+Underfull \hbox (badness 8151) in paragraph at lines 394--394
+\OT1/cmr/m/n/10.95 LED in-di-ca-tors pro-vide
+ []
+
+
+Underfull \hbox (badness 1286) in paragraph at lines 394--394
+\OT1/cmr/m/n/10.95 are seam-lessly in-te-grated
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 394--394
+\OT1/cmr/m/n/10.95 and pro-vide rel-e-vant
+ []
+
+
+Overfull \hbox (8.78186pt too wide) in paragraph at lines 383--397
+ [][] 
+ []
+
+[14pdfTeX warning (ext4): destination with the same identifier (name{figure.6}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.400 
+       <./figures/subsystem.png>]
+Overfull \vbox (47.89345pt too high) has occurred while \output is active []
+
+ [15pdfTeX warning (ext4): destination with the same identifier (name{table.1}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.400 
+      ]
+Underfull \hbox (badness 10000) in paragraph at lines 406--406
+[]\OT1/cmr/bx/n/10.95 Test
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 407--407
+[]\OT1/cmr/m/n/10.95 System
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 407--407
+[]\OT1/cmr/m/n/10.95 Authentication
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 407--407
+[]\OT1/cmr/m/n/10.95 Test the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 407--407
+\OT1/cmr/m/n/10.95 end-to-end
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 407--407
+\OT1/cmr/m/n/10.95 au-then-ti-ca-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 407--407
+\OT1/cmr/m/n/10.95 pro-cess with
+ []
+
+
+Underfull \hbox (badness 3668) in paragraph at lines 407--407
+\OT1/cmr/m/n/10.95 dif-fer-ent RFID
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 407--407
+[]\OT1/cmr/m/n/10.95 System suc-cess-fully
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 407--407
+[]\OT1/cmr/m/n/10.95 Authentication pro-cess
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 407--407
+\OT1/cmr/m/n/10.95 works cor-rectly for
+ []
+
+
+Underfull \hbox (badness 7203) in paragraph at lines 407--407
+\OT1/cmr/m/n/10.95 both valid and in-valid
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 408--408
+[]\OT1/cmr/m/n/10.95 Verify the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 408--408
+\OT1/cmr/m/n/10.95 to han-dle
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 408--408
+\OT1/cmr/m/n/10.95 and re-cover
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 408--408
+\OT1/cmr/m/n/10.95 from er-rors
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 408--408
+[]\OT1/cmr/m/n/10.95 System de-tects and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 408--408
+\OT1/cmr/m/n/10.95 han-dles er-rors such
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 408--408
+\OT1/cmr/m/n/10.95 as in-valid RFID tags,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 408--408
+\OT1/cmr/m/n/10.95 out-of-range ro-tary
+ []
+
+
+Underfull \hbox (badness 2126) in paragraph at lines 408--408
+\OT1/cmr/m/n/10.95 en-coder val-ues, or BLE
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 408--408
+[]\OT1/cmr/m/n/10.95 Error con-di-tions are
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 408--408
+\OT1/cmr/m/n/10.95 prop-erly iden-ti-fied
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 408--408
+\OT1/cmr/m/n/10.95 and han-dled with-out
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 408--408
+\OT1/cmr/m/n/10.95 com-pro-mis-ing sys-tem
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+[]\OT1/cmr/m/n/10.95 Performance
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+[]\OT1/cmr/m/n/10.95 Assess the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+\OT1/cmr/m/n/10.95 sys-tem's
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+\OT1/cmr/m/n/10.95 per-for-mance
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+\OT1/cmr/m/n/10.95 un-der var-i-ous
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+\OT1/cmr/m/n/10.95 con-di-tions,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+\OT1/cmr/m/n/10.95 in-clud-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+\OT1/cmr/m/n/10.95 mul-ti-ple
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+\OT1/cmr/m/n/10.95 au-then-ti-ca-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+\OT1/cmr/m/n/10.95 re-quests and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+\OT1/cmr/m/n/10.95 dif-fer-ent data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+[]\OT1/cmr/m/n/10.95 System main-tains
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+\OT1/cmr/m/n/10.95 and through-put un-der
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 409--409
+\OT1/cmr/m/n/10.95 the de-fined ac-cept-able
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 410--410
+[]\OT1/cmr/m/n/10.95 Security
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 410--410
+[]\OT1/cmr/m/n/10.95 Unauthorized
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 410--410
+\OT1/cmr/m/n/10.95 Ac-cess
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 410--410
+[]\OT1/cmr/m/n/10.95 Test the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 410--410
+\OT1/cmr/m/n/10.95 sys-tem's
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 410--410
+\OT1/cmr/m/n/10.95 re-silience
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 410--410
+\OT1/cmr/m/n/10.95 against
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 410--410
+\OT1/cmr/m/n/10.95 unau-tho-rized
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 410--410
+\OT1/cmr/m/n/10.95 ac-cess
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 410--410
+[]\OT1/cmr/m/n/10.95 System pre-vents
+ []
+
+
+Underfull \hbox (badness 3281) in paragraph at lines 410--410
+\OT1/cmr/m/n/10.95 unau-tho-rized ac-cess and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 410--410
+[]\OT1/cmr/m/n/10.95 Unauthorized ac-cess
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 410--410
+\OT1/cmr/m/n/10.95 at-tempts are ef-fec-tively
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+[]\OT1/cmr/m/n/10.95 Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+[]\OT1/cmr/m/n/10.95 Validate the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\OT1/cmr/m/n/10.95 of en-cryp-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\OT1/cmr/m/n/10.95 tech-niques for
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\OT1/cmr/m/n/10.95 au-then-ti-ca-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+[]\OT1/cmr/m/n/10.95 Authentication data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\OT1/cmr/m/n/10.95 is se-curely en-crypted
+ []
+
+
+Underfull \hbox (badness 5681) in paragraph at lines 411--411
+\OT1/cmr/m/n/10.95 be-fore trans-mis-sion and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 411--411
+\OT1/cmr/m/n/10.95 to in-ter-cep-tion and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 412--412
+[]\OT1/cmr/m/n/10.95 Secure Key
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 412--412
+[]\OT1/cmr/m/n/10.95 Verify the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 412--412
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 412--412
+\OT1/cmr/m/n/10.95 of se-cure
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 412--412
+\OT1/cmr/m/n/10.95 key ex-change
+ []
+
+
+Underfull \hbox (badness 4416) in paragraph at lines 412--412
+[]\OT1/cmr/m/n/10.95 Secure key ex-change is
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 412--412
+\OT1/cmr/m/n/10.95 per-formed suc-cess-fully
+ []
+
+
+Underfull \hbox (badness 3260) in paragraph at lines 412--412
+\OT1/cmr/m/n/10.95 be-tween the server and
+ []
+
+
+Underfull \hbox (badness 1292) in paragraph at lines 412--412
+[]\OT1/cmr/m/n/10.95 Key ex-change pro-cess is
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 412--412
+\OT1/cmr/m/n/10.95 and man-in-the-middle
+ []
+
+
+Overfull \hbox (8.78186pt too wide) in paragraph at lines 404--415
+ [][] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 426--426
+[]\OT1/cmr/m/n/10.95 Target Com-ple-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 426--427
+[]\OT1/cmr/m/n/10.95 Expected Com-ple-tion
+ []
+
+
+Underfull \hbox (badness 4144) in paragraph at lines 428--428
+[]\OT1/cmr/m/n/10.95 RFID Reader
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 428--428
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 428--428
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 429--429
+[]\OT1/cmr/m/n/10.95 Rotary
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 429--429
+\OT1/cmr/m/n/10.95 En-coder
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 429--429
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 429--429
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 430--430
+[]\OT1/cmr/m/n/10.95 BLE
+ []
+
+
+Overfull \hbox (4.60571pt too wide) in paragraph at lines 430--430
+\OT1/cmr/m/n/10.95 Com-mu-ni-ca-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 430--430
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 430--430
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+[]\OT1/cmr/m/n/10.95 Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\OT1/cmr/m/n/10.95 Com-pres-sion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 431--431
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Overfull \hbox (0.65155pt too wide) in paragraph at lines 432--432
+[]\OT1/cmr/m/n/10.95 Authentication
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 432--432
+\OT1/cmr/m/n/10.95 Pro-cess-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 432--432
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 432--432
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 1127) in paragraph at lines 433--433
+[]\OT1/cmr/m/n/10.95 User In-ter-face
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 433--433
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 433--433
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 434--434
+[]\OT1/cmr/m/n/10.95 Power
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 434--434
+\OT1/cmr/m/n/10.95 Man-age-ment
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 434--434
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 434--434
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 3049) in paragraph at lines 435--435
+[]\OT1/cmr/m/n/10.95 Integration of
+ []
+
+
+Underfull \hbox (badness 4144) in paragraph at lines 435--435
+\OT1/cmr/m/n/10.95 RFID Reader
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 435--435
+\OT1/cmr/m/n/10.95 and Ro-tary
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 435--435
+\OT1/cmr/m/n/10.95 En-coder
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 436--436
+[]\OT1/cmr/m/n/10.95 Integration
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 436--436
+\OT1/cmr/m/n/10.95 of BLE
+ []
+
+
+Overfull \hbox (4.60571pt too wide) in paragraph at lines 436--436
+\OT1/cmr/m/n/10.95 Com-mu-ni-ca-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 436--436
+\OT1/cmr/m/n/10.95 and Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 436--436
+\OT1/cmr/m/n/10.95 Com-pres-sion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 437--437
+[]\OT1/cmr/m/n/10.95 Main Sys-tem
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 438--438
+[]\OT1/cmr/m/n/10.95 Main Sys-tem
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 439--439
+[]\OT1/cmr/m/n/10.95 Low Power
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 439--439
+\OT1/cmr/m/n/10.95 Re-quire-ments
+ []
+
+[16pdfTeX warning (ext4): destination with the same identifier (name{table.2}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.443 
+      ]
+Underfull \hbox (badness 10000) in paragraph at lines 457--457
+[]\OT1/cmr/m/n/10.95 Target Com-ple-tion
+ []
+
+
+Underfull \hbox (badness 4144) in paragraph at lines 459--459
+[]\OT1/cmr/m/n/10.95 RFID Reader
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 459--459
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 459--459
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 460--460
+[]\OT1/cmr/m/n/10.95 Rotary
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 460--460
+\OT1/cmr/m/n/10.95 En-coder
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 460--460
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 460--460
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 461--461
+[]\OT1/cmr/m/n/10.95 BLE
+ []
+
+
+Overfull \hbox (4.60571pt too wide) in paragraph at lines 461--461
+\OT1/cmr/m/n/10.95 Com-mu-ni-ca-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 461--461
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 461--461
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 462--462
+[]\OT1/cmr/m/n/10.95 Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 462--462
+\OT1/cmr/m/n/10.95 Com-pres-sion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 462--462
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 462--462
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Overfull \hbox (0.65155pt too wide) in paragraph at lines 463--463
+[]\OT1/cmr/m/n/10.95 Authentication
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 463--463
+\OT1/cmr/m/n/10.95 Pro-cess-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 463--463
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 463--463
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 1127) in paragraph at lines 464--464
+[]\OT1/cmr/m/n/10.95 User In-ter-face
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 464--464
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 464--464
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 465--465
+[]\OT1/cmr/m/n/10.95 Power
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 465--465
+\OT1/cmr/m/n/10.95 Man-age-ment
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 465--465
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 465--465
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 3049) in paragraph at lines 466--466
+[]\OT1/cmr/m/n/10.95 Integration of
+ []
+
+
+Underfull \hbox (badness 4144) in paragraph at lines 466--466
+\OT1/cmr/m/n/10.95 RFID Reader
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 466--466
+\OT1/cmr/m/n/10.95 and Ro-tary
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 466--466
+\OT1/cmr/m/n/10.95 En-coder
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 467--467
+[]\OT1/cmr/m/n/10.95 Integration
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 467--467
+\OT1/cmr/m/n/10.95 of BLE
+ []
+
+
+Overfull \hbox (4.60571pt too wide) in paragraph at lines 467--467
+\OT1/cmr/m/n/10.95 Com-mu-ni-ca-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 467--467
+\OT1/cmr/m/n/10.95 and Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 467--467
+\OT1/cmr/m/n/10.95 Com-pres-sion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 468--468
+[]\OT1/cmr/m/n/10.95 Main Sys-tem
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 470--470
+[]\OT1/cmr/m/n/10.95 Low Power
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--473
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--473
+
+ []
+
+[17pdfTeX warning (ext4): destination with the same identifier (name{table.3}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.473     \end{table}
+                     ]
+Underfull \hbox (badness 10000) in paragraph at lines 476--478
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 476--478
+
+ []
+
+[18pdfTeX warning (ext4): destination with the same identifier (name{table.4}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.478 
+      ]
+Underfull \hbox (badness 10000) in paragraph at lines 479--480
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 481--482
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 483--484
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 485--486
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 487--488
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 491--493
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 491--493
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 494--495
+
+ []
+
+[19]
+Underfull \hbox (badness 10000) in paragraph at lines 496--497
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 498--499
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 500--501
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 506--508
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 506--508
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 509--510
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 511--512
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 513--514
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 515--516
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 517--518
+
+ []
+
+[20]
+Underfull \hbox (badness 10000) in paragraph at lines 519--520
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 524--526
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 524--526
+
+ []
+
+<figures/rotary_encoder1.png, id=579, 240.9pt x 180.675pt>
+File: figures/rotary_encoder1.png Graphic file (type png)
+<use figures/rotary_encoder1.png>
+Package pdftex.def Info: figures/rotary_encoder1.png  used on input line 532.
+(pdftex.def)             Requested size: 101.17729pt x 75.88297pt.
+<figures/clockwise.png, id=580, 490.83376pt x 135.50626pt>
+File: figures/clockwise.png Graphic file (type png)
+<use figures/clockwise.png>
+Package pdftex.def Info: figures/clockwise.png  used on input line 544.
+(pdftex.def)             Requested size: 294.50252pt x 81.30437pt.
+<figures/counterclock.png, id=581, 493.845pt x 134.5025pt>
+File: figures/counterclock.png Graphic file (type png)
+<use figures/counterclock.png>
+Package pdftex.def Info: figures/counterclock.png  used on input line 553.
+(pdftex.def)             Requested size: 296.30928pt x 80.7021pt.
+[21pdfTeX warning (ext4): destination with the same identifier (name{figure.7}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.556 
+      pdfTeX warning (ext4): destination with the same identifier (name{figure.8}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.556 
+       <./figures/rotary_encoder1.png (PNG copy)> <./figures/clockwise.png (PNG copy)>]
+<figures/pinout.png, id=586, 1503.6175pt x 1183.42125pt>
+File: figures/pinout.png Graphic file (type png)
+<use figures/pinout.png>
+Package pdftex.def Info: figures/pinout.png  used on input line 568.
+(pdftex.def)             Requested size: 451.08873pt x 355.02911pt.
+<figures/mfrc_request.png, id=587, 637.38126pt x 594.22pt>
+File: figures/mfrc_request.png Graphic file (type png)
+<use figures/mfrc_request.png>
+Package pdftex.def Info: figures/mfrc_request.png  used on input line 589.
+(pdftex.def)             Requested size: 267.6983pt x 249.5707pt.
+ [22pdfTeX warning (ext4): destination with the same identifier (name{figure.9}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.591 \end{figure}
+                  pdfTeX warning (ext4): destination with the same identifier (name{figure.10}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.591 \end{figure}
+                   <./figures/counterclock.png (PNG copy)> <./figures/pinout.png>]
+<figures/mfrc_auth.png, id=593, 656.4525pt x 598.235pt>
+File: figures/mfrc_auth.png Graphic file (type png)
+<use figures/mfrc_auth.png>
+Package pdftex.def Info: figures/mfrc_auth.png  used on input line 605.
+(pdftex.def)             Requested size: 275.70816pt x 251.25699pt.
+ [23pdfTeX warning (ext4): destination with the same identifier (name{figure.11}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.608 
+       <./figures/mfrc_request.png>]
+<figures/blockdiagram_mfrc522_init.png, id=599, 1507.6325pt x 2789.42125pt>
+File: figures/blockdiagram_mfrc522_init.png Graphic file (type png)
+<use figures/blockdiagram_mfrc522_init.png>
+Package pdftex.def Info: figures/blockdiagram_mfrc522_init.png  used on input line 644.
+(pdftex.def)             Requested size: 422.13423pt x 781.03264pt.
+ [24pdfTeX warning (ext4): destination with the same identifier (name{figure.12}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.647 
+       <./figures/mfrc_auth.png>] [25]
+Overfull \vbox (75.52597pt too high) has occurred while \output is active []
+
+ [26pdfTeX warning (ext4): destination with the same identifier (name{figure.13}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.647 
+       <./figures/blockdiagram_mfrc522_init.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 678--679
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 678--679
+
+ []
+
+<figures/spi_rfid_test.png, id=614, 534.99875pt x 427.5975pt>
+File: figures/spi_rfid_test.png Graphic file (type png)
+<use figures/spi_rfid_test.png>
+Package pdftex.def Info: figures/spi_rfid_test.png  used on input line 695.
+(pdftex.def)             Requested size: 224.69794pt x 179.58972pt.
+[27]
+<figures/version.png, id=631, 387.4475pt x 48.18pt>
+File: figures/version.png Graphic file (type png)
+<use figures/version.png>
+Package pdftex.def Info: figures/version.png  used on input line 701.
+(pdftex.def)             Requested size: 162.72684pt x 20.23544pt.
+<figures/test_error.png, id=632, 312.16624pt x 307.1475pt>
+File: figures/test_error.png Graphic file (type png)
+<use figures/test_error.png>
+Package pdftex.def Info: figures/test_error.png  used on input line 715.
+(pdftex.def)             Requested size: 124.86427pt x 122.85681pt.
+<figures/error.png, id=633, 1270.7475pt x 56.21pt>
+File: figures/error.png Graphic file (type png)
+<use figures/error.png>
+Package pdftex.def Info: figures/error.png  used on input line 721.
+(pdftex.def)             Requested size: 508.29pt x 22.4836pt.
+ [28pdfTeX warning (ext4): destination with the same identifier (name{figure.14}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.733 \item T
+             his segment is workingpdfTeX warning (ext4): destination with the same identifier (name{figure.15}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.733 \item T
+             his segment is workingpdfTeX warning (ext4): destination with the same identifier (name{figure.16}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.733 \item T
+             his segment is workingpdfTeX warning (ext4): destination with the same identifier (name{figure.17}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.733 \item T
+             his segment is working <./figures/spi_rfid_test.png> <./figures/version.png> <./figures/test_error.png> <./figures/error.png>]
+<figures/tag.png, id=640, 1270.7475pt x 74.2775pt>
+File: figures/tag.png Graphic file (type png)
+<use figures/tag.png>
+Package pdftex.def Info: figures/tag.png  used on input line 738.
+(pdftex.def)             Requested size: 508.29pt x 29.71046pt.
+<figures/test_tag.png, id=641, 249.93375pt x 191.71625pt>
+File: figures/test_tag.png Graphic file (type png)
+<use figures/test_tag.png>
+Package pdftex.def Info: figures/test_tag.png  used on input line 752.
+(pdftex.def)             Requested size: 99.97173pt x 76.68513pt.
+<figures/crosscheck.png, id=642, 1084.05pt x 2409.0pt>
+File: figures/crosscheck.png Graphic file (type png)
+<use figures/crosscheck.png>
+Package pdftex.def Info: figures/crosscheck.png  used on input line 759.
+(pdftex.def)             Requested size: 325.21751pt x 722.7056pt.
+ [29pdfTeX warning (ext4): destination with the same identifier (name{figure.18}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.762 
+      pdfTeX warning (ext4): destination with the same identifier (name{figure.19}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.762 
+       <./figures/tag.png> <./figures/test_tag.png>]
+Overfull \vbox (17.19893pt too high) has occurred while \output is active []
+
+ [30pdfTeX warning (ext4): destination with the same identifier (name{figure.20}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.762 
+       <./figures/crosscheck.png>]
+<figures/2+.jpg, id=653, 3035.34pt x 4047.12pt>
+File: figures/2+.jpg Graphic file (type jpg)
+<use figures/2+.jpg>
+Package pdftex.def Info: figures/2+.jpg  used on input line 784.
+(pdftex.def)             Requested size: 607.05725pt x 809.40967pt.
+
+Overfull \hbox (94.90762pt too wide) in paragraph at lines 784--785
+ [][] 
+ []
+
+[31]
+Overfull \vbox (117.503pt too high) has occurred while \output is active []
+
+ [32pdfTeX warning (ext4): destination with the same identifier (name{figure.21}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.787 
+       <./figures/2+.jpg>]
+<figures/4+.jpg, id=662, 3035.34pt x 4047.12pt>
+File: figures/4+.jpg Graphic file (type jpg)
+<use figures/4+.jpg>
+Package pdftex.def Info: figures/4+.jpg  used on input line 790.
+(pdftex.def)             Requested size: 607.05725pt x 809.40967pt.
+
+Overfull \hbox (94.90762pt too wide) in paragraph at lines 790--791
+ [][] 
+ []
+
+
+Overfull \vbox (117.503pt too high) has occurred while \output is active []
+
+ [33pdfTeX warning (ext4): destination with the same identifier (name{figure.22}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.793 
+       <./figures/4+.jpg>]
+<figures/2-.jpg, id=667, 3035.34pt x 4047.12pt>
+File: figures/2-.jpg Graphic file (type jpg)
+<use figures/2-.jpg>
+Package pdftex.def Info: figures/2-.jpg  used on input line 805.
+(pdftex.def)             Requested size: 607.05725pt x 809.40967pt.
+
+Overfull \hbox (94.90762pt too wide) in paragraph at lines 805--806
+ [][] 
+ []
+
+[34]
+Overfull \vbox (117.503pt too high) has occurred while \output is active []
+
+ [35pdfTeX warning (ext4): destination with the same identifier (name{figure.23}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.808 
+       <./figures/2-.jpg>]
+<figures/4-.jpg, id=676, 4047.12pt x 3035.34pt>
+File: figures/4-.jpg Graphic file (type jpg)
+<use figures/4-.jpg>
+Package pdftex.def Info: figures/4-.jpg  used on input line 812.
+(pdftex.def)             Requested size: 809.40967pt x 607.05725pt.
+
+Overfull \hbox (297.26004pt too wide) in paragraph at lines 812--813
+ [][] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 822--824
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 822--824
+
+ []
+
+[36pdfTeX warning (ext4): destination with the same identifier (name{figure.24}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.824 
+       <./figures/4-.jpg>]
+Underfull \hbox (badness 10000) in paragraph at lines 825--826
+
+ []
+
+[37]
+Underfull \hbox (badness 10000) in paragraph at lines 852--852
+[]\OT1/cmr/m/n/10.95 Target Com-ple-tion
+ []
+
+
+Underfull \hbox (badness 4144) in paragraph at lines 854--854
+[]\OT1/cmr/m/n/10.95 RFID Reader
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 854--854
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 854--854
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 855--855
+[]\OT1/cmr/m/n/10.95 Rotary
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 855--855
+\OT1/cmr/m/n/10.95 En-coder
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 855--855
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 855--855
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 856--856
+[]\OT1/cmr/m/n/10.95 BLE
+ []
+
+
+Overfull \hbox (4.60571pt too wide) in paragraph at lines 856--856
+\OT1/cmr/m/n/10.95 Com-mu-ni-ca-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 856--856
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 856--856
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 857--857
+[]\OT1/cmr/m/n/10.95 Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 857--857
+\OT1/cmr/m/n/10.95 Com-pres-sion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 857--857
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 857--857
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Overfull \hbox (0.65155pt too wide) in paragraph at lines 858--858
+[]\OT1/cmr/m/n/10.95 Authentication
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 858--858
+\OT1/cmr/m/n/10.95 Pro-cess-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 858--858
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 858--858
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 1127) in paragraph at lines 859--859
+[]\OT1/cmr/m/n/10.95 User In-ter-face
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 859--859
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 859--859
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 860--860
+[]\OT1/cmr/m/n/10.95 Power
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 860--860
+\OT1/cmr/m/n/10.95 Man-age-ment
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 860--860
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 860--860
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 3049) in paragraph at lines 861--861
+[]\OT1/cmr/m/n/10.95 Integration of
+ []
+
+
+Underfull \hbox (badness 4144) in paragraph at lines 861--861
+\OT1/cmr/m/n/10.95 RFID Reader
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 861--861
+\OT1/cmr/m/n/10.95 and Ro-tary
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 861--861
+\OT1/cmr/m/n/10.95 En-coder
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 862--862
+[]\OT1/cmr/m/n/10.95 Integration
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 862--862
+\OT1/cmr/m/n/10.95 of BLE
+ []
+
+
+Overfull \hbox (4.60571pt too wide) in paragraph at lines 862--862
+\OT1/cmr/m/n/10.95 Com-mu-ni-ca-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 862--862
+\OT1/cmr/m/n/10.95 and Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 862--862
+\OT1/cmr/m/n/10.95 Com-pres-sion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 863--863
+[]\OT1/cmr/m/n/10.95 Main Sys-tem
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 865--865
+[]\OT1/cmr/m/n/10.95 Low Power
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 844--868
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 844--868
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 870--871
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 870--871
+
+ []
+
+[38pdfTeX warning (ext4): destination with the same identifier (name{table.5}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.871 
+      ]
+Underfull \hbox (badness 10000) in paragraph at lines 876--877
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 876--877
+
+ []
+
+<figures/slilicon_labs_documentation.png, id=696, 1105.12875pt x 764.8575pt>
+File: figures/slilicon_labs_documentation.png Graphic file (type png)
+<use figures/slilicon_labs_documentation.png>
+Package pdftex.def Info: figures/slilicon_labs_documentation.png  used on input line 881.
+(pdftex.def)             Requested size: 221.02184pt x 152.96878pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 878--883
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 885--886
+
+ []
+
+[39pdfTeX warning (ext4): destination with the same identifier (name{figure.25}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.890  
+       * <./figures/slilicon_labs_documentation.png>]
+Underfull \hbox (badness 4647) in paragraph at lines 909--913
+\OT1/cmr/m/n/10.95 The cus-tom ser-vice, named "Ob-ject Trans-fer Ser-vice," is iden-ti-fied by a unique UUID of
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 922--922
+[]\OT1/cmr/m/n/10.95 Object Trans-fer
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 922--923
+[]\OT1/cmr/m/n/10.95 Custom ser-vice for
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 924--924
+[]\OT1/cmr/m/n/10.95 Object Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 924--925
+[]\OT1/cmr/m/n/10.95 Characteristic that
+ []
+
+
+Underfull \hbox (badness 1609) in paragraph at lines 924--925
+\OT1/cmr/m/n/10.95 holds the RFID data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 924--925
+\OT1/cmr/m/n/10.95 to be trans-mit-ted.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 924--925
+\OT1/cmr/m/n/10.95 Sup-ports read and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 926--926
+[]\OT1/cmr/m/n/10.95 Object Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 926--927
+[]\OT1/cmr/m/n/10.95 Descriptor that
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 926--927
+\OT1/cmr/m/n/10.95 pro-vides ad-di-tional
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 926--927
+\OT1/cmr/m/n/10.95 in-for-ma-tion about
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 926--927
+\OT1/cmr/m/n/10.95 the Ob-ject Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 926--927
+\OT1/cmr/m/n/10.95 Char-ac-ter-is-tic.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 926--927
+\OT1/cmr/m/n/10.95 Sup-ports read and
+ []
+
+
+Overfull \hbox (19.5472pt too wide) in paragraph at lines 918--929
+ [][] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 933--936
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 933--936
+
+ []
+
+[40pdfTeX warning (ext4): destination with the same identifier (name{table.6}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.936 
+      ]
+Underfull \hbox (badness 10000) in paragraph at lines 937--938
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 942--943
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 942--943
+
+ []
+
+[41]
+<figures/step1.png, id=738, 702.625pt x 351.3125pt>
+File: figures/step1.png Graphic file (type png)
+<use figures/step1.png>
+Package pdftex.def Info: figures/step1.png  used on input line 972.
+(pdftex.def)             Requested size: 281.04501pt x 140.5225pt.
+<figures/step2.png, id=739, 702.625pt x 351.3125pt>
+File: figures/step2.png Graphic file (type png)
+<use figures/step2.png>
+Package pdftex.def Info: figures/step2.png  used on input line 993.
+(pdftex.def)             Requested size: 281.04501pt x 140.5225pt.
+ [42pdfTeX warning (ext4): destination with the same identifier (name{figure.26}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1010 S
+        tep 4: Extract two minimum frequency nodes. Add a new internal node ...pdfTeX warning (ext4): destination with the same identifier (name{figure.27}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1010 S
+        tep 4: Extract two minimum frequency nodes. Add a new internal node ... <./figures/step1.png (PNG copy)> <./figures/step2.png (PNG copy)>]
+<figures/step3.png, id=745, 1003.75pt x 501.875pt>
+File: figures/step3.png Graphic file (type png)
+<use figures/step3.png>
+Package pdftex.def Info: figures/step3.png  used on input line 1013.
+(pdftex.def)             Requested size: 401.49289pt x 200.74643pt.
+<figures/step4.png, id=746, 1003.75pt x 402.50375pt>
+File: figures/step4.png Graphic file (type png)
+<use figures/step4.png>
+Package pdftex.def Info: figures/step4.png  used on input line 1031.
+(pdftex.def)             Requested size: 401.49289pt x 160.99864pt.
+<figures/step5.png, id=747, 1003.75pt x 526.96875pt>
+File: figures/step5.png Graphic file (type png)
+<use figures/step5.png>
+Package pdftex.def Info: figures/step5.png  used on input line 1048.
+(pdftex.def)             Requested size: 401.49289pt x 210.78375pt.
+ [43pdfTeX warning (ext4): destination with the same identifier (name{figure.28}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1050 \end{figure}
+                   pdfTeX warning (ext4): destination with the same identifier (name{figure.29}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1050 \end{figure}
+                    <./figures/step3.png (PNG copy)> <./figures/step4.png (PNG copy)>]
+<figures/step6.png, id=752, 1003.75pt x 526.96875pt>
+File: figures/step6.png Graphic file (type png)
+<use figures/step6.png>
+Package pdftex.def Info: figures/step6.png  used on input line 1066.
+(pdftex.def)             Requested size: 401.49289pt x 210.78375pt.
+ [44pdfTeX warning (ext4): destination with the same identifier (name{figure.30}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1084 
+       pdfTeX warning (ext4): destination with the same identifier (name{figure.31}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1084 
+        <./figures/step5.png (PNG copy)> <./figures/step6.png (PNG copy)>] [45] [46]
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1228
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1227--1228
+
+ []
+
+<figures/test_huffman_tree.png, id=784, 750.805pt x 654.445pt>
+File: figures/test_huffman_tree.png Graphic file (type png)
+<use figures/test_huffman_tree.png>
+Package pdftex.def Info: figures/test_huffman_tree.png  used on input line 1251.
+(pdftex.def)             Requested size: 150.15834pt x 130.88667pt.
+[47]
+<figures/test_encoding.png, id=795, 885.3075pt x 725.71124pt>
+File: figures/test_encoding.png Graphic file (type png)
+<use figures/test_encoding.png>
+Package pdftex.def Info: figures/test_encoding.png  used on input line 1268.
+(pdftex.def)             Requested size: 177.05835pt x 145.13968pt.
+<figures/test_decoding.png, id=796, 937.5025pt x 857.2025pt>
+File: figures/test_decoding.png Graphic file (type png)
+<use figures/test_decoding.png>
+Package pdftex.def Info: figures/test_decoding.png  used on input line 1285.
+(pdftex.def)             Requested size: 187.49718pt x 171.43745pt.
+ [48pdfTeX warning (ext4): destination with the same identifier (name{figure.32}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1288 \subsubsection
+                     {Test Case 4: Error Handling}pdfTeX warning (ext4): destination with the same identifier (name{figure.33}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1288 \subsubsection
+                     {Test Case 4: Error Handling} <./figures/test_huffman_tree.png> <./figures/test_encoding.png>]
+<figures/test_error_huffman.png, id=808, 1019.81pt x 857.2025pt>
+File: figures/test_error_huffman.png Graphic file (type png)
+<use figures/test_error_huffman.png>
+Package pdftex.def Info: figures/test_error_huffman.png  used on input line 1302.
+(pdftex.def)             Requested size: 203.95839pt x 171.43745pt.
+ [49pdfTeX warning (ext4): destination with the same identifier (name{figure.34}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1314 \item T
+              est Case 2: The input data is accurately encoded into the expe...pdfTeX warning (ext4): destination with the same identifier (name{figure.35}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1314 \item T
+              est Case 2: The input data is accurately encoded into the expe... <./figures/test_decoding.png> <./figures/test_error_huffman.png>]
+<figures/huffman_stream.png, id=817, 1071.00125pt x 324.21124pt>
+File: figures/huffman_stream.png Graphic file (type png)
+<use figures/huffman_stream.png>
+Package pdftex.def Info: figures/huffman_stream.png  used on input line 1322.
+(pdftex.def)             Requested size: 428.39291pt x 129.68219pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1326--1327
+
+ []
+
+<figures/efrconnet.png, id=818, 1084.05pt x 2409.0pt>
+File: figures/efrconnet.png Graphic file (type png)
+<use figures/efrconnet.png>
+Package pdftex.def Info: figures/efrconnet.png  used on input line 1331.
+(pdftex.def)             Requested size: 216.80615pt x 481.79147pt.
+[50pdfTeX warning (ext4): destination with the same identifier (name{figure.36}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1334 
+        <./figures/huffman_stream.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 1339--1340
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1339--1340
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1341--1343
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1346--1347
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1346--1347
+
+ []
+
+[51pdfTeX warning (ext4): destination with the same identifier (name{figure.37}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1348 I
+        n the final week of the project, the focus was on the successful int... <./figures/efrconnet.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 1352--1353
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1352--1353
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1361--1361
+[]\OT1/cmr/m/n/10.95 Target Com-ple-tion
+ []
+
+
+Underfull \hbox (badness 4144) in paragraph at lines 1363--1363
+[]\OT1/cmr/m/n/10.95 RFID Reader
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1363--1363
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 1363--1363
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1364--1364
+[]\OT1/cmr/m/n/10.95 Rotary
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1364--1364
+\OT1/cmr/m/n/10.95 En-coder
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1364--1364
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 1364--1364
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1365--1365
+[]\OT1/cmr/m/n/10.95 BLE
+ []
+
+
+Overfull \hbox (4.60571pt too wide) in paragraph at lines 1365--1365
+\OT1/cmr/m/n/10.95 Com-mu-ni-ca-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1365--1365
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 1365--1365
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1366--1366
+[]\OT1/cmr/m/n/10.95 Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1366--1366
+\OT1/cmr/m/n/10.95 Com-pres-sion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1366--1366
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 1366--1366
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Overfull \hbox (0.65155pt too wide) in paragraph at lines 1367--1367
+[]\OT1/cmr/m/n/10.95 Authentication
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1367--1367
+\OT1/cmr/m/n/10.95 Pro-cess-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1367--1367
+\OT1/cmr/m/n/10.95 Sub-sys-tem
+ []
+
+
+Overfull \hbox (3.38905pt too wide) in paragraph at lines 1367--1367
+\OT1/cmr/m/n/10.95 im-ple-men-ta-tion| 
+ []
+
+
+Underfull \hbox (badness 1127) in paragraph at lines 1368--1368
+[]\OT1/cmr/m/n/10.95 User In-ter-face
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1369--1369
+[]\OT1/cmr/m/n/10.95 Power
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1369--1369
+\OT1/cmr/m/n/10.95 Man-age-ment
+ []
+
+
+Underfull \hbox (badness 3049) in paragraph at lines 1370--1370
+[]\OT1/cmr/m/n/10.95 Integration of
+ []
+
+
+Underfull \hbox (badness 4144) in paragraph at lines 1370--1370
+\OT1/cmr/m/n/10.95 RFID Reader
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1370--1370
+\OT1/cmr/m/n/10.95 and Ro-tary
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1371--1371
+[]\OT1/cmr/m/n/10.95 Integration
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1371--1371
+\OT1/cmr/m/n/10.95 of BLE
+ []
+
+
+Overfull \hbox (4.60571pt too wide) in paragraph at lines 1371--1371
+\OT1/cmr/m/n/10.95 Com-mu-ni-ca-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1371--1371
+\OT1/cmr/m/n/10.95 and Data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1372--1372
+[]\OT1/cmr/m/n/10.95 Main Sys-tem
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1374--1374
+[]\OT1/cmr/m/n/10.95 Low Power
+ []
+
+[52]
+Underfull \hbox (badness 10000) in paragraph at lines 1380--1381
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1380--1381
+
+ []
+
+[53pdfTeX warning (ext4): destination with the same identifier (name{table.7}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1402 
+       ]
+Underfull \hbox (badness 10000) in paragraph at lines 1403--1408
+
+ []
+
+<figures/final_report/encoded.png, id=837, 1941.2525pt x 905.3825pt>
+File: figures/final_report/encoded.png Graphic file (type png)
+<use figures/final_report/encoded.png>
+Package pdftex.def Info: figures/final_report/encoded.png  used on input line 1411.
+(pdftex.def)             Requested size: 388.24362pt x 181.07329pt.
+<figures/final_report/decoded.png, id=838, 1949.2825pt x 933.4875pt>
+File: figures/final_report/decoded.png Graphic file (type png)
+<use figures/final_report/decoded.png>
+Package pdftex.def Info: figures/final_report/decoded.png  used on input line 1418.
+(pdftex.def)             Requested size: 389.8496pt x 186.69418pt.
+[54pdfTeX warning (ext4): destination with the same identifier (name{table.8}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1421 
+       pdfTeX warning (ext4): destination with the same identifier (name{figure.38}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1421 
+        <./figures/final_report/encoded.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 1427--1428
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1427--1428
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1429--1430
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1431--1432
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1433--1434
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1435--1436
+
+ []
+
+<figures/final_report/block_diagram_sleep.png, id=846, 1272.755pt x 575.14874pt>
+File: figures/final_report/block_diagram_sleep.png Graphic file (type png)
+<use figures/final_report/block_diagram_sleep.png>
+Package pdftex.def Info: figures/final_report/block_diagram_sleep.png  used on input line 1441.
+(pdftex.def)             Requested size: 254.5465pt x 115.02771pt.
+<figures/final_report/peak.png, id=847, 1927.2pt x 1084.05pt>
+File: figures/final_report/peak.png Graphic file (type png)
+<use figures/final_report/peak.png>
+Package pdftex.def Info: figures/final_report/peak.png  used on input line 1448.
+(pdftex.def)             Requested size: 385.43318pt x 216.80615pt.
+[55pdfTeX warning (ext4): destination with the same identifier (name{figure.39}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1451 
+       pdfTeX warning (ext4): destination with the same identifier (name{figure.40}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1451 
+        <./figures/final_report/decoded.png> <./figures/final_report/block_diagram_sleep.png>]
+<figures/final_report/rfid.png, id=853, 1927.2pt x 1084.05pt>
+File: figures/final_report/rfid.png Graphic file (type png)
+<use figures/final_report/rfid.png>
+Package pdftex.def Info: figures/final_report/rfid.png  used on input line 1454.
+(pdftex.def)             Requested size: 385.43318pt x 216.80615pt.
+<figures/final_report/without_connection.png, id=854, 1927.2pt x 1084.05pt>
+File: figures/final_report/without_connection.png Graphic file (type png)
+<use figures/final_report/without_connection.png>
+Package pdftex.def Info: figures/final_report/without_connection.png  used on input line 1462.
+(pdftex.def)             Requested size: 385.43318pt x 216.80615pt.
+ [56pdfTeX warning (ext4): destination with the same identifier (name{figure.41}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1465 
+       pdfTeX warning (ext4): destination with the same identifier (name{figure.42}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1465 
+        <./figures/final_report/peak.png> <./figures/final_report/rfid.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 1469--1470
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1469--1470
+
+ []
+
+<figures/final_report/pins.png, id=861, 1293.83376pt x 696.6025pt>
+File: figures/final_report/pins.png Graphic file (type png)
+<use figures/final_report/pins.png>
+Package pdftex.def Info: figures/final_report/pins.png  used on input line 1473.
+(pdftex.def)             Requested size: 388.15312pt x 208.98236pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1478--1480
+
+ []
+
+[57pdfTeX warning (ext4): destination with the same identifier (name{figure.43}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1480 
+       pdfTeX warning (ext4): destination with the same identifier (name{figure.44}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1480 
+        <./figures/final_report/without_connection.png> <./figures/final_report/pins.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 1481--1483
+
+ []
+
+<./figures/emoji/u1F62C.png, id=867, 160.6pt x 160.6pt>
+File: ./figures/emoji/u1F62C.png Graphic file (type png)
+<use ./figures/emoji/u1F62C.png>
+Package pdftex.def Info: ./figures/emoji/u1F62C.png  used on input line 1484.
+(pdftex.def)             Requested size: 160.5996pt x 160.5996pt.
+File: ./figures/emoji/u1F62C.png Graphic file (type png)
+<use ./figures/emoji/u1F62C.png>
+Package pdftex.def Info: ./figures/emoji/u1F62C.png  used on input line 1484.
+(pdftex.def)             Requested size: 160.5996pt x 160.5996pt.
+File: ./figures/emoji/u1F62C.png Graphic file (type png)
+<use ./figures/emoji/u1F62C.png>
+Package pdftex.def Info: ./figures/emoji/u1F62C.png  used on input line 1484.
+(pdftex.def)             Requested size: 160.5996pt x 160.5996pt.
+File: ./figures/emoji/u1F62C.png Graphic file (type png)
+<use ./figures/emoji/u1F62C.png>
+Package pdftex.def Info: ./figures/emoji/u1F62C.png  used on input line 1484.
+(pdftex.def)             Requested size: 160.5996pt x 160.5996pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 1484--1485
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1486--1487
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1488--1489
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1490--1491
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1494--1496
+
+ []
+
+[58 <./figures/emoji/u1F62C.png>]
+Underfull \hbox (badness 3724) in paragraph at lines 1507--1508
+[]\OT1/cmr/m/n/10.95 Expected Re-sult: The Huff-man en-cod-ing al-go-rithm should ac-cu-rately com-press the
+ []
+
+<figures/final_report/test_huffman.png, id=874, 916.42375pt x 1045.9075pt>
+File: figures/final_report/test_huffman.png Graphic file (type png)
+<use figures/final_report/test_huffman.png>
+Package pdftex.def Info: figures/final_report/test_huffman.png  used on input line 1511.
+(pdftex.def)             Requested size: 183.2815pt x 209.1778pt.
+<figures/final_report/authenticated_value.png, id=875, 1084.05pt x 2409.0pt>
+File: figures/final_report/authenticated_value.png Graphic file (type png)
+<use figures/final_report/authenticated_value.png>
+Package pdftex.def Info: figures/final_report/authenticated_value.png  used on input line 1544.
+(pdftex.def)             Requested size: 216.80615pt x 481.79147pt.
+[59pdfTeX warning (ext4): destination with the same identifier (name{figure.45}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1547 
+        <./figures/final_report/test_huffman.png>]
+<figures/final_report/wrong_encoder_value_app.png, id=888, 1084.05pt x 2409.0pt>
+File: figures/final_report/wrong_encoder_value_app.png Graphic file (type png)
+<use figures/final_report/wrong_encoder_value_app.png>
+Package pdftex.def Info: figures/final_report/wrong_encoder_value_app.png  used on input line 1550.
+(pdftex.def)             Requested size: 216.80615pt x 481.79147pt.
+ [60pdfTeX warning (ext4): destination with the same identifier (name{figure.46}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1553 
+        <./figures/final_report/authenticated_value.png>]
+<figures/final_report/authenicated.jpg, id=894, 1342.01375pt x 1375.1375pt>
+File: figures/final_report/authenicated.jpg Graphic file (type jpg)
+<use figures/final_report/authenicated.jpg>
+Package pdftex.def Info: figures/final_report/authenicated.jpg  used on input line 1573.
+(pdftex.def)             Requested size: 268.398pt x 275.02263pt.
+ [61pdfTeX warning (ext4): destination with the same identifier (name{figure.47}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1576 
+        <./figures/final_report/wrong_encoder_value_app.png>]
+<figures/final_report/not_authenticated.jpg, id=903, 1313.90875pt x 1321.93875pt>
+File: figures/final_report/not_authenticated.jpg Graphic file (type jpg)
+<use figures/final_report/not_authenticated.jpg>
+Package pdftex.def Info: figures/final_report/not_authenticated.jpg  used on input line 1590.
+(pdftex.def)             Requested size: 262.7771pt x 264.38307pt.
+ [62pdfTeX warning (ext4): destination with the same identifier (name{figure.48}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1593 
+        <./figures/final_report/authenicated.jpg>] [63pdfTeX warning (ext4): destination with the same identifier (name{figure.49}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1631 \item A
+               test case for rotary encoder rotation detection has been adde... <./figures/final_report/not_authenticated.jpg>]
+Underfull \hbox (badness 10000) in paragraph at lines 1641--1667
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1672--1674
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1672--1674
+
+ []
+
+[64pdfTeX warning (ext4): destination with the same identifier (name{table.9}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.1678 
+       ] [65] (./report3.aux)
+
+LaTeX Warning: There were multiply-defined labels.
+
+Package rerunfilecheck Info: File `report3.out' has not changed.
+(rerunfilecheck)             Checksum: CA410FA59A58F3A5318B4272646A93B9;9641.
+ ) 
+Here is how much of TeX's memory you used:
+ 16719 strings out of 478287
+ 257512 string characters out of 5849289
+ 630181 words of memory out of 5000000
+ 34237 multiletter control sequences out of 15000+600000
+ 478603 words of font info for 61 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 68i,11n,77p,1254b,1809s stack positions out of 5000i,500n,10000p,200000b,80000s
+pdfTeX warning (dest): name{http://en.wikipedia.org/wiki/Huffman_coding} has been referenced but does not exist, replaced by a fixed one
+
+{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc}</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbxti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm0900.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1095.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/zapfding/uzdr.pfb>
+Output written on report3.pdf (66 pages, 28783442 bytes).
+PDF statistics:
+ 1054 PDF objects out of 1200 (max. 8388607)
+ 889 compressed objects within 9 object streams
+ 330 named destinations out of 1000 (max. 500000)
+ 736 words of extra memory for PDF output out of 10000 (max. 10000000)
+

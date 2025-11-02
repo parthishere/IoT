@@ -1,0 +1,79 @@
+States:
+**********************
+
+1. INITIAL_STATE
+2. DISCOVERING_SERVICES
+3. DISCOVERING_CHARACTERISTICS
+4. ENABLING_INDICATIONS
+5. END_STATE
+
+
+
+Events:
+**********************
+
+1. sl_bt_evt_system_boot_id
+2. sl_bt_evt_scanner_scan_report_id
+3. sl_bt_evt_connection_opened_id
+4. sl_bt_evt_gatt_procedure_completed_id
+5. sl_bt_evt_gatt_service_id
+6. sl_bt_evt_gatt_characteristic_id
+7. sl_bt_evt_connection_close_id
+8. sl_bt_evt_gatt_characteristics_value_id
+
+
+
+Transitions & Actions:
+**********************
+
+INITIAL_STATE -> DISCOVERING_SERVICES
+Event:
+- sl_bt_evt_connection_opened_id
+Actions:
+- sl_bt_gatt_discover_primary_services_by_uuid()
+Notes:
+- we will get sl_bt_evt_gatt_service_id in event_responder we will save the services that we
+need and will find characteristic from the services.
+
+
+DISCOVERING_SERVICES -> DISCOVERING_CHARACTERISTICS
+Event:
+- sl_bt_evt_gatt_procedure_completed_id
+Actions:
+- sl_bt_gatt_discover_characteristics_by_uuid()
+Notes:
+- after calling the api we will get sl_bt_evt_gatt_characteristic_id event in event event_responder
+we will need to save the characteristic that we need
+
+
+DISCOVERING_CHARACTERISTICS -> ENABLING_INDICATIONS
+Event:
+- sl_bt_evt_gatt_procedure_completed_id
+Actions:
+- Save GATT HTM characteristic handle
+- sl_bt_gatt_set_characteristic_notification()
+Notes:
+- After enabling indication we will need to wailt for the gatt event to
+be completed so that we can get value data on each sl_bt_evt_gatt_characteristic_value_id
+and we need to take care of that event in the event responder by sending confirmation to the server
+about the received indication
+
+
+ENABLING_INDICATIONS -> END_STATE
+Event:
+- sl_bt_evt_gatt_procedure_completed_id
+Actions:
+- Transition to END_STATE
+Notes:
+- handle sl_bt_evt_gatt_characteristic_value_id event by updating display and sending confirmation
+sl_bt_gatt_send_characteristic_confirmation().
+
+
+DISCONNECTED -> INITIAL_STATE
+Event:
+- sl_bt_evt_connection_closed_id
+Actions:
+- Transition to INITIAL_STATE
+Notes:
+- Nothing to do just wait for close event
+

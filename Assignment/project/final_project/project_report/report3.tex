@@ -1,0 +1,1689 @@
+
+\documentclass[a4paper,11pt]{article}%,twocolumn
+\input{settings/packages}
+\input{settings/page}
+\input{settings/macros}
+\usepackage[ framed, numbered]{matlab-prettifier}%framed,%
+\usepackage{listings}
+\usepackage{physics}
+\usepackage{pdfpages}
+\usepackage[toc,page]{appendix}
+\usepackage{float}
+% for code
+\usepackage{listings}
+\usepackage{color}
+\usepackage{pifont}
+
+\usepackage{scalerel,xparse}
+\NewDocumentCommand\emojismile{}{
+    \scalerel*{
+        \includegraphics{./figures/emoji/u1F62C.png}
+    }{X}
+}
+
+
+% Define colors
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+% Setup the listings package
+\lstset{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\footnotesize,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2
+}
+
+
+
+\begin{document}
+\input{content/title_page}
+
+\pagebreak
+
+\tableofcontents
+\listoffigures
+\listoftables
+\vfill
+\begin{center}
+	\textbf{\textit{*PDF is clickable}}
+\end{center}
+
+\pagebreak
+
+\section{Project Proposal}
+\textbf{Student Name:}\\
+Parth Rajeshkumar Thakkar\\
+ParthRajeshkumar.Thakkar@colorado.edu
+
+\subsection{Project Overview}
+Section Author: Parth Thakkar\\\\
+
+For ECEN 5823 Course Project, I have opted Option 1 in which the objective of the project is to develop an authentication system that utilizes RFID tags and a rotary encoder for user identification and verification. The system will use Bluetooth Low Energy (BLE) to transmit the RFID data and rotary encoder values between the server and client devices. To optimize data transmission, Huffman encoding will be employed for data compression.
+
+The client will recieve the compressed data from server and decompress it to get original data without any loss, The data will include RFID tag data, rotery encoder data and time stamp for which the data has accumulated.
+
+The main goals of the project are as follows:
+\begin{enumerate}
+    \item Implement a reliable and accurate RFID authentication mechanism
+    \item Establish secure BLE communication between the server and client devices
+    \item Optimize data transmission using data compression techniques
+    \item Design a user-friendly interface for the authentication process
+    \item Implement energy-efficient operation using RFID interrupts and sleep mode
+    \item Conduct comprehensive testing and validation of the system
+    \item Explore potential enhancements and future extensions
+\end{enumerate}
+
+Choosing between other Lossless algorithms, sending RFID data to the client, Huffman encoding would be a more suitable choice compared to Run-Length Encoding (RLE). Huffman encoding is a variable-length coding technique that assigns shorter bit sequences to more frequently occurring characters or symbols, resulting in effective data compression. RFID data typically consists of unique identifiers, and Huffman encoding can efficiently compress this type of data.
+
+RLE, on the other hand, is more effective when there are long sequences of repeated characters or symbols in the data. It replaces consecutive identical symbols with a single instance of the symbol and a count of its occurrences. RLE may not provide significant compression for RFID data, as it is unlikely to have long repeated sequences.
+
+\subsection{High Level Requirements}
+Section Author: Parth Thakkar\\\\
+
+\begin{enumerate}
+    \item The system shall comprise a pair - a BLE server and a BLE client, both running on Silicon Labs Gecko Boards (EFR32BG13).
+    \item The Gecko board acting as the server shall host an MFRC522 RFID reader module and a rotary encoder.
+    \begin{itemize}
+        \item  The MFRC522 RFID reader shall read RFID tag data when an RFID tag is presented.
+        \item The rotary encoder shall capture user input values within the range of -255 to 255.
+    \end{itemize} 
+    
+    \item The Gecko board server shall implement and advertise a custom GATT service for RFID authentication.
+    \begin{itemize}
+        \item The service shall have characteristics for RFID tag data and rotary encoder values. 
+        \item When an RFID tag is read and the rotary encoder value is captured, the server shall send the authentication data to the client.
+    \end{itemize}
+    
+    \item The server shall employ Huffman encoding to compress the RFID and rotary encoder data before transmission to optimize bandwidth usage and energy efficiency.
+    \item The server shall establish a secure, encrypted BLE connection with the client Gecko board through bonding.
+    The server shall utilize RFID interrupts to awaken from sleep mode (EM3) when an RFID tag is detected, process the authentication request, and then return to sleep mode until the next interrupt.
+    \item The server code shall be optimized for low energy consumption, maintaining the lowest possible energy mode(s) suitable for the application.
+    \item The client shall receive the compressed authentication data from the server over the BLE radio.
+    \begin{itemize}
+        \item The client shall decompress the received data using Huffman decoding to retrieve the original RFID tag data and rotary encoder values. 
+        \item The client shall validate the received authentication data against the predefined user profiles and their associated RFID tags and rotary encoder values.
+    \end{itemize}
+    \item The client shall display the authentication status and relevant information on the inbuilt LCD interface.
+    \begin{itemize}
+        \item The LCD shall indicate whether the authentication was successful or unsuccessful based on the received data.
+        \item  The LCD shall display the current connection status (e.g., discovering, connected, bonded) and any other relevant system information.
+    \end{itemize}
+    
+    \item The client shall incorporate LED indicators to provide visual cues for the authentication process status, such as success or failure.
+    \item The system shall ensure the security and confidentiality of the transmitted authentication data through encryption and secure key exchange mechanisms.
+    \item The system shall be rigorously tested to verify the functionality, reliability, and security of the RFID authentication process.
+    \begin{itemize}
+        \item Unit testing shall be performed to validate individual components, such as RFID reading, rotary encoder input, and data compression.
+        \item Integration testing shall be conducted to ensure seamless interaction between hardware and software components. 
+        \item System-level testing shall be carried out to assess the end-to-end authentication process with different RFID tags and rotary encoder values. 
+        \item  Security testing shall be performed to evaluate the robustness of the system against unauthorized access attempts and to validate the effectiveness of the implemented security measures.
+    \end{itemize}
+    \item The system shall be designed with scalability and extensibility in mind, allowing for future enhancements such as integration with access control systems, support for multiple client devices, and implementation of additional security measures like multi-factor authentication.
+\end{enumerate}
+
+\subsection{High Level Design}
+
+\subsubsection{Design Overview}
+Section Author: Parth Thakkar\\\\
+
+The RFID-based authentication system consists of two main components: the BLE server and the BLE client, both implemented on Silicon Labs Gecko Boards (RFR32BG13). The server is responsible for reading RFID tags, capturing rotary encoder input, compressing the authentication data, and securely transmitting it to the client over BLE. The client receives the compressed data, decompresses it, validates the authentication parameters, and provides user feedback through an LCD interface and LED indicators.
+
+
+\subsubsection{Wireless Communication Details / Data types}
+Section Author: Parth Thakkar\\\\
+
+
+\textbf{Object Transfer Service for RFID}
+\begin{enumerate}
+    \item Object Transfer Service (OTS) for RFID Data:\\
+    Service UUID: 1825\\
+    Service Name: "Object Transfer Service"
+    \item Characteristics for Object Transfer Service: a. OTS Feature Characteristic:\\
+    Characteristic UUID: 2ABD\\
+    Characteristic Name: "OTS Feature"\\
+    Characteristic Properties: Read\\
+    Characteristic Value:\\
+    Data Type: Unsigned Integer (32-bit)\\
+    Length: 4 bytes\\
+    Description: This characteristic indicates the features supported by the OTS server.
+    \item Object Name Characteristic:\\
+    Characteristic UUID: 2ABE\\
+    Characteristic Name: "Object Name"\\
+    Characteristic Properties: Read\\
+    Characteristic Value:\\
+    Data Type: UTF-8 String\\
+    Length: Variable\\
+    Description: This characteristic holds the name of the RFID object being transferred.\\
+    \item Object Type Characteristic:\\
+    Characteristic UUID: 2ABF\\
+    Characteristic Name: "Object Type"\\
+    Characteristic Properties: Read\\
+    Characteristic Value:\\
+    Data Type: UUID (128-bit)\\
+    Length: 16 bytes\\
+    Description: This characteristic indicates the type of the RFID object being transferred.\\
+    \item Object Size Characteristic:\\
+    Characteristic UUID: 2AC0\\
+    Characteristic Name: "Object Size"\\
+    Characteristic Properties: Read\\
+    Characteristic Value:\\
+    Data Type: Unsigned Integer (32-bit)\\
+    Length: 4 bytes\\
+    Description: This characteristic holds the size of the RFID object being transferred.\\
+    \item Object Properties Characteristic:\\
+    Characteristic UUID: 2AC1\\
+    Characteristic Name: "Object Properties"\\
+    Characteristic Properties: Read\\
+    Characteristic Value:\\
+    Data Type: Unsigned Integer (32-bit)\\
+    Length: 4 bytes\\
+    Description: This characteristic indicates the properties of the RFID object being transferred.
+    \item Object Action Control Point Characteristic:
+    Characteristic UUID: 2AC2\\
+    Characteristic Name: "Object Action Control Point"\\
+    Characteristic Properties: Write\\
+    Characteristic Value:\\
+    Data Type: Unsigned Integer (8-bit)\\
+    Length: 1 byte\\
+    Description: This characteristic is used to control the transfer of the RFID object.
+    \item Object Action Control Point Response Characteristic:\\
+    Characteristic UUID: 2AC3\\
+    Characteristic Name: "Object Action Control Point Response"\\
+    Characteristic Properties: Notify\\
+    Characteristic Value:\\
+    Data Type: Unsigned Integer (8-bit)\\
+    Length: 1 byte\\
+    Description: This characteristic provides the response to the Object Action Control Point commands.
+    \item Object List Control Point Characteristic:\\
+    Characteristic UUID: 2AC4\\
+    Characteristic Name: "Object List Control Point"\\
+    Characteristic Properties: Write\\
+    Characteristic Value:\\
+    Data Type: Unsigned Integer (8-bit)\\
+    Length: 1 byte\\
+    Description: This characteristic is used to control the listing of RFID objects.
+    \item Object List Control Point Response Characteristic:
+    Characteristic UUID: 2AC5\\
+    Characteristic Name: "Object List Control Point Response"\\
+    Characteristic Properties: Notify\\
+    Characteristic Value:\\
+    Data Type: Unsigned Integer (8-bit)\\
+    Length: 1 byte\\
+    Description: This characteristic provides the response to the Object List Control Point commands.\\
+    \item Object Changed Characteristic:\\
+    Characteristic UUID: 2AC6\\
+    Characteristic Name: "Object Changed"\\
+    Characteristic Properties: Indicate\\
+    Characteristic Value:\\
+    Data Type: Boolean\\
+    Length: 1 byte\\
+    Description: This characteristic indicates whether the RFID object has changed.\\
+\end{enumerate}
+
+\textbf{Custom Service for Rotary encoder}
+
+\begin{enumerate}
+    \item Custom Service for Rotary Encoder:\\
+    Service UUID: 00000001-38c8-433e-87ec-652a2d136289\\
+    Service Name: "Rotary Encoder Service"\\
+    \item Characteristics for Rotary Encoder Service: a. Rotary Encoder Value Characteristic:\\
+    Characteristic UUID: 00000002-38c8-433e-87ec-652a2d136289\\
+    Characteristic Name: "Rotary Encoder Value"\\
+    Characteristic Properties: Read, Notify\\
+    Characteristic Value:\\
+    Data Type: Integer (16-bit)\\
+    Length: 2 bytes\\
+    Range: -255 to 255\\
+    Description: This characteristic holds the rotary encoder value. The server writes the rotary encoder value to this characteristic, and the client reads it.
+\end{enumerate}
+
+
+When an RFID tag is detected, the server reads the tag data and compresses it using Huffman encoding. The compressed RFID tag data is then transferred using the Object Transfer Service (OTS) characteristics. The server reads the value from the rotary encoder and writes it to the "Rotary Encoder Value" characteristic, sending a notification to the client. The client receives the compressed RFID tag data using the OTS characteristics and the rotary encoder value through the custom service. Upon receiving the compressed RFID tag data, the client decompresses it using Huffman decoding. The client validates the received RFID tag data and rotary encoder value against the predefined user profiles to determine the authentication status. Finally, the client updates the LCD interface to display the authentication status and provides visual feedback through LED indicators.
+
+\pagebreak
+\subsubsection{Functional hardware block diagram}
+Section Author: Parth Thakkar\\\\
+hardware block diagram illustrates the components and connections of the RFID-based authentication system. At the top, the RFID reader and rotary encoder are shown as input devices connected to the server, which is an EFR32BG13 board. The server board processes the data from these input devices and applies Huffman encoding for data compression. The compressed data is then transmitted via Bluetooth Low Energy (BLE) to the client, which is another EFR32BG13 board. The client board receives the encoded data, decodes it using Huffman decoding, and performs authentication checks. The authentication status is displayed on an LCD connected to the client board, and if the authentication is successful, an LED is turned on, and a servo motor is activated. The diagram provides a clear overview of the main components and the flow of data within the RFID-based authentication system.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.6]{figures/hwblcodiagram.png}
+	\caption{Hardware block diagram}
+	\label{idealbpfilter}
+\end{figure}
+
+\subsubsection{Functional software block diagram}
+Section Author: Parth Thakkar\\\\
+
+software block diagram illustrates the components and flow of the RFID-based authentication system. At the center, the Event Handler acts as the core component, receiving events from the BLE stack, Object Transfer Service, and Custom Service. The BLE stack handles the Bluetooth Low Energy communication, while the Huffman Encoding block is responsible for compressing and decompressing data. The LCD UI interacts with the Event Handler to display relevant information to the user. The Event Handler communicates with the RFID reader and rotary encoder through their respective drivers, which are implemented using SPI (Serial Peripheral Interface) and GPIO interrupts. The RFID driver reads the RFID tag data, while the rotary encoder driver captures the user input from the rotary encoder. The Event Handler processes the received data and triggers appropriate actions, such as sending data over BLE or updating the LCD UI. Overall, this software architecture enables efficient handling of events, data compression, and communication between the various components of the RFID-based authentication system
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.38]{figures/sw_block_diagram_client.png}
+	\caption{Software Block diagram For Client}
+	\label{idealbpfilter}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.38]{figures/swblockdiagram_server.png}
+	\caption{Software Block diagram For Server}
+	\label{idealbpfilter}
+\end{figure}
+
+\subsubsection{Energy modes}
+Section Author: Parth Thakkar\\\\
+
+Gecko remains in EM3 (Sleep Mode) until an RFID tag is detected or the rotary encoder is rotated, which triggers a wake-up event. Upon wake-up, the system enters EM0 (Active Mode) to process the authentication data, perform data compression, and send BLE notifications. After completing the necessary tasks, the system goes back to EM3 to conserve power until the next wake-up event occurs.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.32]{figures/energymode.png}
+	\caption{Energy modes}
+	\label{idealbpfilter}
+\end{figure}
+
+\subsubsection{User interface}
+Section Author: Parth Thakkar\\\\
+Buttons:
+\begin{enumerate}
+    \item PB1 Button (Bonding Initiation):
+    \begin{itemize}
+        \item The PB1 button is used to initiate the bonding process between the server and the client.
+        \item When the user presses the PB1 button on the server, it triggers the bonding request to the client.
+    \end{itemize}
+    \item PB0 Button (Bonding Confirmation):
+    \begin{itemize}
+        \item The PB0 button is used to confirm the bonding process on the client side
+        \item After the server/client initiates the bonding request, the client receives a notification.
+    \end{itemize}
+    \item The servo motor is used to provide a physical indication of the authentication status.
+    \begin{itemize}
+        \item If the received data matches the predefined values for a valid authentication, the servo motor is activated.
+    \end{itemize}
+    \item LED (Light-Emitting Diode):
+    \begin{itemize}
+        \item After the client processes the received RFID data and encoder value, it determines the authentication result.
+        If the authentication is successful, the LED is turned on
+    \end{itemize}
+    \item The LCD is used to display detailed information and messages to the user.
+    \begin{itemize}
+        \item It can show the current status of the system, such as "Ready for Authentication," "Bonding in Progress," or "Authentication Successful."
+        \item The LCD can also display the received RFID data and encoder value for reference or debugging purposes.
+        \item In case of an authentication failure, the LCD can display an appropriate error message, such as "Wrong Card or Encoder Value."
+    \end{itemize}
+\end{enumerate}
+
+
+Interaction Flow:
+\begin{enumerate}
+    \item The user initiates the bonding process by pressing the PB1 button on the client.
+    \item The client sends a bonding request to the client, which is indicated on the LCD.
+    \item The user confirms the bonding by pressing the PB0 button on the server.
+    \item Once the bonding is established, the user can proceed with the authentication process.
+    \item The user presents the RFID card to the reader and adjusts the rotary encoder to the correct value.
+    \item The server detects the RFID card, reads the data, and sends it along with the encoder value to the client.
+    \item The client receives the data, processes it, and determines the authentication result.
+    \item If the authentication is successful, the LCD displays a success message, the LED turns on, and the servo motor performs a predefined movement.
+    \item If the authentication fails, the LCD displays an error message, the LED remains off, and the servo motor does not activate.
+    \item The user can retry the authentication process or take appropriate actions based on the feedback provided by the LCD, LED, and servo motor.
+\end{enumerate}
+
+
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.32]{figures/LCD.png}
+	\caption{User Interface}
+	\label{idealbpfilter}
+\end{figure}
+
+
+\subsubsection{Subsystem}
+
+\begin{enumerate}
+    \item The RFID subsystem consists of an MFRC522 RFID reader module that reads RFID tag data when a tag is presented. It communicates with the server microcontroller using SPI interface and generates an interrupt to wake up the server from sleep mode when a tag is detected.
+
+    \item The Rotary Encoder Subsystem (hardware) captures user input by measuring the rotation and direction of the encoder. It generates an interrupt to wake up the server from sleep mode when rotated and provides values from -255 to 255 for authentication purposes.
+    
+    \item The BLE Communication Subsystem (software) uses Silicon Labs EFR32BG13 Gecko Boards to securely connect between the server and client. It establishes a secure connection using bonding and encryption, and utilizes the Object Transfer Service (OTS) for transmitting RFID tag data. A custom Rotary Encoder Service is used for transmitting rotary encoder values.
+    
+    \item The Data Compression Subsystem (software) compresses the RFID tag data and rotary encoder values before transmission. It reduces data sent over BLE while optimizing bandwidth and power consumption. Decompression is done on the receiving side to determine authentication status based on comparison results.
+\end{enumerate}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.42]{figures/subsystem.png}
+	\caption{User Interface}
+	\label{idealbpfilter}
+\end{figure}
+
+
+\subsubsection{Test Plan}
+Section Author: Parth Thakkar\\\\
+
+
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|p{0.10\textwidth}|p{0.15\textwidth}|p{0.15\textwidth}|p{0.25\textwidth}|p{0.25\textwidth}|}
+    \hline
+    \textbf{Test Category} & \textbf{Test Case} & \textbf{Description} & \textbf{Expected Result} & \textbf{Pass/Fail Criteria} \\\hline
+    Unit Testing & RFID Reading & Verify the functionality of the MFRC522 RFID reader module. & RFID tags are accurately read and the corresponding data is obtained. & RFID tag data is correctly captured and processed by the server. \\\hline
+    & Rotary Encoder Input & Test the rotary encoder input functionality. & Rotary encoder values are accurately captured within the range of -255 to 255. & Rotary encoder input is correctly processed by the server. \\\hline
+    & Data Compression & Validate the implementation of Huffman encoding and decoding. & Authentication data is successfully compressed on the server and decompressed on the client. & Compressed data is correctly transmitted and decompressed without loss of information. \\\hline
+    & BLE Communication & Test the establishment of a secure BLE connection between the server and client. & BLE connection is successfully established using bonding and encryption. & Secure BLE connection is achieved and data is transmitted reliably. \\\hline
+    & Energy Efficiency & Verify the server's ability to enter and exit sleep mode based on RFID interrupts. & Server enters sleep mode when inactive and awakens correctly upon RFID tag detection. & Energy consumption is minimized while maintaining functionality. \\\hline
+    Integration Testing & RFID Reader Integration & Test the integration of the MFRC522 RFID reader with the server board. & RFID reader is successfully interfaced with the server and reads RFID tags accurately. & RFID tag data is correctly captured and processed by the integrated system. \\\hline
+    & Rotary Encoder Integration & Verify the integration of the rotary encoder with the server board. & Rotary encoder is correctly interfaced with the server and captures user input values. & Rotary encoder values are accurately captured and processed by the integrated system. \\\hline
+    & Data Compression Integration & Test the integration of Huffman encoding and decoding with the BLE communication. & Authentication data is successfully compressed, transmitted over BLE, and decompressed on the client. & Compressed data is correctly transmitted and decompressed in the integrated system. \\\hline
+    & User Interface Integration & Validate the integration of the LCD interfaces and LED indicators with the authentication process. & LCD interfaces display the correct information and LED indicators provide accurate visual cues. & User interface components are seamlessly integrated and provide relevant information. \\\hline
+    
+    \end{tabular}
+    \caption{Testing Plan for RFID-based Authentication System}
+    \label{tab:testing_plan1}
+    \end{table}
+
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|p{0.10\textwidth}|p{0.15\textwidth}|p{0.15\textwidth}|p{0.25\textwidth}|p{0.25\textwidth}|}
+    \hline
+    \textbf{Test Category} & \textbf{Test Case} & \textbf{Description} & \textbf{Expected Result} & \textbf{Pass/Fail Criteria} \\\hline
+    System Testing & Authentication Process & Test the end-to-end authentication process with different RFID tags and rotary encoder values. & System successfully authenticates users based on the provided RFID tags and rotary encoder values. & Authentication process works correctly for both valid and invalid authentication parameters. \\\hline
+    & Error Handling & Verify the system's ability to handle and recover from errors gracefully. & System detects and handles errors such as invalid RFID tags, out-of-range rotary encoder values, or BLE connection failures. & Error conditions are properly identified and handled without compromising system stability. \\\hline
+    & Performance Testing & Assess the system's performance under various conditions, including multiple authentication requests and different data sizes. & System maintains acceptable response times and throughput under varying load conditions. & Performance metrics meet the defined acceptable thresholds. \\\hline
+    Security Testing & Unauthorized Access Attempts & Test the system's resilience against unauthorized access attempts. & System prevents unauthorized access and maintains the integrity of the authentication process. & Unauthorized access attempts are effectively detected and blocked. \\\hline
+    & Data Encryption & Validate the implementation of encryption techniques for authentication data. & Authentication data is securely encrypted before transmission and decrypted correctly on the client side. & Encrypted data is resistant to interception and tampering. \\\hline
+    & Secure Key Exchange & Verify the implementation of secure key exchange protocols. & Secure key exchange is performed successfully between the server and client. & Key exchange process is resistant to eavesdropping and man-in-the-middle attacks. \\\hline
+    
+    \end{tabular}
+    \caption{Testing Plan for RFID-based Authentication System}
+    \label{tab:testing_plan2}
+    \end{table}
+
+\begin{table}[H]
+\centering
+\caption{Project Schedule}
+\label{tab:schedule}
+
+\begin{tabular}{|p{2.5cm}|p{4cm}|p{4cm}|p{4cm}|}
+\hline
+Task & Student(s) Responsible & Target Completion Date & Expected Completion Date \\
+\hline
+RFID Reader Subsystem implementation & Parth & EOD April 15 & \\\hline
+Rotary Encoder Subsystem implementation & Parth & EOD April 17 & \\\hline
+BLE Communication Subsystem implementation & Parth & EOD April 20 & \\\hline
+Data Compression Subsystem implementation & Parth & EOD April 22 & \\\hline
+Authentication Processing Subsystem implementation & Parth & EOD April 23 & \\\hline
+User Interface Subsystem implementation & Parth & EOD April 24 & \\\hline
+Power Management Subsystem implementation & Parth & EOD April 25 & \\\hline
+Integration of RFID Reader and Rotary Encoder Subsystems & Parth & EOD April 27 & \\\hline
+Integration of BLE Communication and Data Compression Subsystems & Parth & EOD April 28 & \\\hline
+Main System Integration & Parth & EOD April 30 & \\\hline
+Main System Testing & Parth & EOD April 30 & \\\hline
+Low Power Requirements Testing & Parth & EOD May 1 & \\\hline
+\hline
+\end{tabular}
+\end{table}
+
+
+\textbf{GitHub repository URL:} \href{https://github.com/CU-ECEN-5823/ecen5823-courseproject-parthishere}{https://github.com/CU-ECEN-5823/ecen5823-courseproject-parthishere}
+
+\section{Update 1}
+\subsection{Updated Project Schedule}
+Section Author: Parth Thakkar\\\\
+\begin{table}[H]
+    \centering
+    \caption{Project Schedule}
+    \label{tab:schedule}
+    
+    \begin{tabular}{|p{2.5cm}|p{4cm}|p{4cm}|p{4cm}|}
+    \hline
+    Task & Student(s) Responsible & Target Completion Date & Completion Date \\
+    \hline
+    RFID Reader Subsystem implementation & Parth & EOD April 15 & April 14 \\\hline
+    Rotary Encoder Subsystem implementation & Parth & EOD April 17 & April 14 \\\hline
+    BLE Communication Subsystem implementation & Parth & EOD April 20 & EOD April 20\\\hline
+    Data Compression Subsystem implementation & Parth & EOD April 22 & EOD April 22\\\hline
+    Authentication Processing Subsystem implementation & Parth & EOD April 23 & EOD April 23 \\\hline
+    User Interface Subsystem implementation & Parth & EOD April 24 & EOD April 24\\\hline
+    Power Management Subsystem implementation & Parth & EOD April 25 & EOD April 25\\\hline
+    Integration of RFID Reader and Rotary Encoder Subsystems & Parth & EOD April 27 & April 14\\\hline
+    Integration of BLE Communication and Data Compression Subsystems & Parth & EOD April 28 & EOD April 28\\\hline
+    Main System Integration & Parth & EOD April 30 & EOD April 30\\\hline
+    Main System & Parth & EOD April 30 & EOD April 30\\\hline
+    Low Power Requirements & Parth & EOD May 1 & EOD April 30\\\hline
+    \hline
+    \end{tabular}
+    \end{table}
+
+\subsection{Status}
+Section Author: Parth Thakkar\\\\
+Over the past week, I have made significant progress in developing the necessary drivers and integrating the components for the project. I successfully implemented the SPI driver, which enables communication between the microcontroller and the RFID module. This involved configuring the SPI peripheral, setting the appropriate clock speed, and handling the data transmission and reception.\\
+
+With the SPI driver in place, I proceeded to create the RFID driver. This driver provides a high-level interface for interacting with the RFID module, abstracting the low-level details of the communication protocol. I implemented functions for initializing the RFID module, sending commands, and receiving responses. The RFID driver currently works flawlessly without the display, but I encountered some issues when attempting to integrate it with the display, which I will discuss in more detail later.\\
+
+In addition to the SPI and RFID drivers, I also developed a driver for the rotary encoder. The rotary encoder allows the user to input information by rotating a knob, which generates pulses that can be interpreted by the microcontroller. I implemented the necessary functions to detect the rotation direction and track the position of the encoder. This involved configuring the GPIO pins as inputs and setting up interrupts to capture the encoder events.\\
+
+While I have made substantial progress, there are still some challenges and improvements to be addressed. One notable issue is the integration of the RFID module with the display. When initializing the display, it appears to interfere with the RFID module's functionality, causing it to stop reading. I suspect this is related to a conflict in the SPI driver, and I will need to investigate further to resolve this issue.\\
+
+Moving forward, my plan for the upcoming week is to focus on developing the Huffman encoding algorithm. Huffman encoding is a data compression technique that assigns variable-length codes to characters based on their frequency of occurrence. By implementing this algorithm, we can reduce the amount of data that needs to be stored or transmitted, thereby optimizing the system's memory usage and communication bandwidth.\\
+
+Additionally, I will continue working on integrating all the components of the system, including the RFID module, display, and rotary encoder. This will involve carefully examining the interactions between the different drivers and identifying any potential conflicts or compatibility issues. I will also focus on optimizing the power consumption of the system by implementing low-power modes and efficient power management techniques.\\
+
+Overall, while there have been some challenges, I am pleased with the progress made so far. The development of the SPI, RFID, and rotary encoder drivers lays a solid foundation for the project. In the coming week, I will concentrate on refining the integration, implementing the Huffman encoding algorithm, and addressing any remaining issues to ensure a robust and efficient system.
+\subsection{Design changes}
+Section Author: Parth Thakkar\\\\
+During the development process, I encountered a challenge related to the wake-up interrupt functionality. Initially, I planned to use the RFID interrupt to wake up the board whenever an RFID card was detected. However, upon further investigation, I discovered that configuring the RFID interrupts is a complex and time-consuming task.\\
+
+After attempting to implement the RFID interrupt and encountering some unexpected results, I decided to modify the design and use the rotary encoder as the primary wake-up source instead. This change simplifies the wake-up mechanism and eliminates the need for the intricate RFID interrupt setup.\\
+
+Under the new design, the board will wake up whenever a change in the rotary encoder position is detected. Once awake, the board will read the RFID module 3-4 times within that time span to check for the presence of an RFID card. This approach ensures that the RFID functionality is still utilized effectively without relying on the RFID interrupt.\\
+
+It's important to note that this design change does not significantly impact the overall low power consumption of the system. The wake-up sequence is triggered by the rotary encoder, and the RFID module is only read a few times during that period. The power consumed by these operations is relatively minimal compared to the power saved by keeping the board in a low-power state when not in use.\\
+
+Furthermore, I had not previously proposed using the RFID interrupt as the sole wake-up source. The original design already included the rotary encoder as a wake-up trigger, so this change aligns with the initial plan while simplifying the implementation.\\
+
+By modifying the wake-up mechanism to rely on the rotary encoder instead of the RFID interrupt, I can focus on developing a more straightforward and reliable system. This change allows me to allocate more time and effort to other critical aspects of the project, such as integrating the components and optimizing performance.
+
+
+\subsection{Challenges}
+Section Author: Parth Thakkar\\\\
+One of the major challenges I encountered during the development process was the integration of the display and the RFID module. Despite having functional drivers for both components individually, combining them proved to be a complex task.\\
+
+The issue manifests when I initialize the display. As soon as the display is initialized, the RFID module stops responding and fails to read any RFID cards. This behavior suggests a potential conflict between the display and the RFID module, likely related to the SPI driver.\\
+
+I extensively investigated the problem and tried various approaches to resolve it. One of my initial attempts involved setting the chip select line high to deselect the RFID module when communicating with the display. However, even with this modification, the RFID module remained unresponsive, consistently returning a value of 0xFF when attempting to read any register.\\
+
+To further troubleshoot the issue, I explored the possibility of explicitly disabling the \texttt{sensor\_enable} pin, which controls the power supply to the display. By toggling this pin, I aimed to isolate the display and prevent any interference with the RFID module. Unfortunately, this approach did not yield the desired results, and the RFID module continued to exhibit the same unresponsive behavior.\\
+
+The complexity of the problem is compounded by the fact that the display driver is already implemented in the provided API, and modifying it is not a viable option. This limitation leads me to make certain assumptions about the API's functionality. One possibility is that the API does not properly handle the chip select line, as there is no explicit mention of it in the project configuration or generated files. It is unclear whether the chip select line is unused, not configured, held high by software, or managed internally by the API without being exposed in the configuration interface.\\
+
+To overcome this challenge, I am considering two potential solutions. The first approach involves explicitly disabling the \texttt{sensor\_enable} pin, deselecting the display's slave select line, and enabling the slave select line of the RFID module's SPI interface. By carefully managing these control signals, I aim to establish a clear separation between the display and the RFID module, preventing any conflicts during communication.\\
+
+The second approach entails modifying the USART pins used for the SPI interface. By using a different set of USART pins for the RFID module, such as USART2, I can avoid any clashes with the display's SPI interface. This solution would require reconfiguring the SPI driver and ensuring that the new pin assignments are compatible with the overall system design.\\
+
+Resolving the integration challenge between the display and the RFID module is a top priority. I will continue to investigate the issue, gather more information about the API's behavior, and explore the proposed solutions. By carefully analyzing the problem and methodically testing different approaches, I am confident that I will find a suitable workaround to ensure seamless integration of these critical components.
+
+\subsection{Updates}
+Section Author: Parth Thakkar\\\\
+A rotary encoder is a type of position sensor which is used for determining the angular position of a rotating shaft. It generates an electrical signal, either analog or digital, according to the rotational movement.\\
+
+\textbf{How Rotary Encoder Works}\\
+Let’s take a closer look at the encoder and see its working principle. Here’s how the square wave pulses are generated: The encoder has a disk with evenly spaced contact zones that are connected to the common pin C and two other separate contact pins A and B, as illustrated below.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.42]{figures/rotary_encoder1.png}
+	\caption{User Interface}
+\end{figure}
+
+
+\textbf{Rotary Encoder How It Works Working Principle}\\
+When the disk will start rotating step by step, the pins A and B will start making contact with the common pin and the two square wave output signals will be generated accordingly.
+
+Any of the two outputs can be used for determining the rotated position if we just count the pulses of the signal. However, if we want to determine the rotation direction as well, we need to consider both signals at the same time.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.6]{figures/clockwise.png}
+	\caption{Clock wise signal coming from Rotary Encoder}
+\end{figure}
+
+
+We can notice that the two output signals are displaced at 90 degrees out of phase from each other. If the encoder is rotating clockwise the output A will be ahead of output B.
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.6]{figures/counterclock.png}
+	\caption{Counter Clock Signal coming from Rotary encoder}
+\end{figure}
+
+
+So if we count the steps each time the signal changes, from High to Low or from Low to High, we can notice at that time the two output signals have opposite values. Vice versa, if the encoder is rotating counter clockwise, the output signals have equal values. So considering this, we can easily program our controller to read the encoder position and the rotation direction.
+
+
+So I am using GPIO interrupts to check for which edge comes first and according to that I am increasing Count for rotary encoder.
+
+
+\textbf{pinout for EFR32BG13}
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.3]{figures/pinout.png}
+	\caption{Pinout}
+\end{figure}
+
+
+
+\textbf{API reference:}
+
+
+\textbf{MFRC522\_Request}:
+\begin{itemize}
+\item Description: This function is used to find RFID cards and read the card type number.
+\item Input: The function takes two parameters: the request mode and a pointer to store the card type.
+\item Output: The function returns the status of the operation, indicating success or error.
+\item Flow Chart:
+\end{itemize}
+
+Start $\rightarrow$ Prepare request command $\rightarrow$ Send request command $\rightarrow$ Check response $\rightarrow$ Return status $\rightarrow$ End
+
+\begin{figure}[H]
+\centering
+\includegraphics[scale=0.42]{figures/mfrc_request.png}
+\caption{MFRC request function}
+\end{figure}
+
+\textbf{MFRC522\_Auth}:
+\begin{itemize}
+\item Description: This function is responsible for verifying the card password using the provided authentication mode, block address, sector key, and card serial number.
+\item Input: The function requires four parameters: the authentication mode, block address, sector key, and card serial number.
+\item Output: The function returns the status of the authentication operation, indicating success or error.
+\item Flow Chart:
+\end{itemize}
+
+Start $\rightarrow$ Prepare authentication command $\rightarrow$ Send authentication command $\rightarrow$ Check response $\rightarrow$ Return status $\rightarrow$ End
+
+\begin{figure}[H]
+\centering
+\includegraphics[scale=0.42]{figures/mfrc_auth.png}
+\caption{MFRC\_Auth\ function}
+\end{figure}
+
+\textbf{MFRC522\_SelectTag}:
+\begin{itemize}
+\item Description: This function selects a specific card based on its serial number and reads the card's memory capacity.
+\item Input: The function takes a pointer to the card's serial number as input.
+\item Output: The function returns the card's memory capacity.
+\item Flow Chart:
+\end{itemize}
+
+Start $\rightarrow$ Prepare select tag command $\rightarrow$ Calculate CRC $\rightarrow$ Send select tag command $\rightarrow$ Check response $\rightarrow$ Return card capacity $\rightarrow$ End
+
+\textbf{MFRC522\_Halt}:
+\begin{itemize}
+\item Description: This function sends a command to the RFID card to put it into hibernation mode.
+\item Input: The function does not require any input parameters.
+\item Output: The function does not return any value.
+\item Flow Chart:
+\end{itemize}
+
+Start $\rightarrow$ Prepare halt command $\rightarrow$ Calculate CRC $\rightarrow$ Send halt command $\rightarrow$ End
+
+\textbf{MFRC522\_StopCrypto1}:
+\begin{itemize}
+\item Description: This function clears the MFCrypto1On bit in the Status2Reg register to stop the encryption.
+\item Input: The function does not require any input parameters.
+\item Output: The function does not return any value.
+\item Flow Chart:
+\end{itemize}
+Start $\rightarrow$ Clear MFCrypto1On bit $\rightarrow$ End
+
+
+\textbf{Main code flow:}
+The main code flow of the RFID reader functionality can be summarized as follows:
+
+\begin{figure}[H]
+	\centering
+	\includegraphics[scale=0.28]{figures/blockdiagram_mfrc522_init.png}
+	\caption{Driver initialize and usage}
+\end{figure}
+
+\begin{enumerate}
+\item The code initializes a variable \texttt{status} to 0 and calls the \texttt{MFRC522\_Request} function with the parameter \texttt{PICC\_REQIDL} to search for available RFID cards. If a card is detected (indicated by \texttt{status} equal to \texttt{MI\_OK}), the code proceeds to the next steps.
+
+\item Upon successful card detection, the code increments a variable \texttt{result} and logs the card information using the \texttt{LOG\_INFO} function for debugging purposes.
+
+\item Subsequently, the code invokes the \texttt{MFRC522\_Anticoll} function to perform anti-collision detection and retrieve the card's unique serial number (UID). If the operation is successful, the code increments \texttt{result} and logs the UID.
+
+\item The retrieved UID is then stored in an array named \texttt{UID} for later use.
+
+\item The code proceeds to call the \texttt{MFRC522\_SelectTag} function to select the detected card for further operations. If the selection is successful, the code increments \texttt{result}.
+
+\item To authenticate the selected card, the code calculates the sector key using a matrix \texttt{Mx1} and the UID. The computed sector key is stored in an array named \texttt{SectorKey}.
+
+\item The code attempts to authenticate the card by calling the \texttt{MFRC522\_Auth} function, passing the authentication mode (\texttt{0x60} for keyA), block address (\texttt{3}), \texttt{SectorKey}, and \texttt{cardstr} as parameters.
+
+\item If the authentication is successful (indicated by \texttt{status} equal to \texttt{MI\_OK}), the code increments \texttt{result} and logs "Auth. OK" for debugging.
+
+\item In case a specific GPIO pin (\texttt{SW1\_pin} on \texttt{SW\_PORT}) is low (suggesting a button press), the code enters a block to clear the card's data. It populates the \texttt{card\_data} array with predefined values to erase the card's content. The modified \texttt{card\_data} is then written to block 3 of the card using the \texttt{MFRC522\_Write} function. If the write operation is successful, the code increments \texttt{result} and logs "Card Cleared!" for confirmation.
+
+\item If the authentication fails, the code enters an else block where it reinitializes \texttt{cardstr} and \texttt{status} variables. It then attempts to locate the card again by calling \texttt{MFRC522\_Request}, \texttt{MFRC522\_Anticoll}, and \texttt{MFRC522\_SelectTag} functions in sequence.
+
+\item The code sets the \texttt{SectorKey} to default values (\texttt{0xFF}) and tries to authenticate the card once more using \texttt{MFRC522\_Auth}.
+
+\item If the authentication succeeds and the specific GPIO pin is low, the code enters a block to modify the card's data. It calculates new values for \texttt{card\_data} using the \texttt{Mx1} matrix and UID, and sets specific access bits and user bytes. The updated \texttt{card\_data} is then written to block
+\end{enumerate} 
+
+
+
+
+\subsection{Test Plan}
+Section Author: Parth Thakkar\\\\
+
+\begin{itemize}
+\item Check if the SPI peripheral is correctly initialized with the desired configuration.
+\item Verify that the clock speed and other settings are set according to the RFID module's requirements.
+\end{itemize}
+
+\subsubsection{RFID initialize}
+\begin{itemize}
+\item Send known data patterns from the microcontroller to the RFID module using the SPI driver.
+\item Verify that the data is transmitted accurately and received by the RFID module.
+\item We will read data on address 0x37 (version register) and it should give us 0x92 for the version number.
+\item This segment is working
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.42]{figures/spi_rfid_test.png}
+    \caption{Testing Flowchart}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.42]{figures/version.png}
+    \caption{Reading Version}
+\end{figure}
+
+\subsubsection{Error Condition}
+\begin{itemize}
+\item Simulate error conditions, such as disconnecting the RFID module during communication.
+\item Verify that the SPI driver detects and handles the errors gracefully.
+\item Check if appropriate error messages or status codes are generated.
+\item This segment is working
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.40]{figures/test_error.png}
+    \caption{Error Flowchart}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.40]{figures/error.png}
+    \caption{Error}
+\end{figure}
+
+
+
+
+\subsubsection{RFID Card Read}
+\begin{itemize}
+\item Test the RFID driver's ability to detect the presence of RFID cards.
+\item Crosscheck the Tag ID read from the RFID reader.
+\item Verify that the driver accurately reports the presence or absence of cards.
+\item This segment is working
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.40]{figures/tag.png}
+    \caption{Tag read}
+\end{figure}
+
+
+\subsubsection{RFID Card Crosscheck}
+\begin{itemize}
+\item Test the RFID driver's capability to read data from RFID cards.
+\item Use RFID cards with known data and verify that the driver correctly retrieves the data.( I have used Phone app to confirm that)
+\item This segment is working
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.40]{figures/test_tag.png}
+    \caption{Crosscheck}
+\end{figure}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.30]{figures/crosscheck.png}
+    \caption{Tag read from Phone app}
+\end{figure}
+
+
+
+
+\subsubsection{Rotery Encoder}
+\begin{itemize}
+\item Check if the rotary encoder driver initializes correctly.
+\item Verify that the necessary GPIO pins are configured as inputs and interrupts are enabled.
+\item This segment is working
+\end{itemize}
+
+
+\subsubsection{Rotery Encoder Clockwise direction}
+\begin{itemize}
+\item Rotate the rotary encoder in the clockwise direction.
+\item Verify that the driver accurately detects the rotation and increments the position counter.
+\item Test with different rotation speeds and step sizes.
+\item This segment is working
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/2+.jpg}
+    \caption{Clock wise +2}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/4+.jpg}
+    \caption{Clock wise +4}
+\end{figure}
+
+
+\subsubsection{Rotery Encoder Counterclock wise direction}
+\begin{itemize}
+\item Rotate the rotary encoder in the counter-clockwise direction.
+\item Verify that the driver accurately detects the rotation and decrements the position counter.
+\item Test with different rotation speeds and step sizes.
+\item This segment is working
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/2-.jpg}
+    \caption{Counter Clock wise -2}
+\end{figure}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/4-.jpg}
+    \caption{Counter Clock wise -4}
+\end{figure}
+
+
+     
+
+       
+
+\subsection{Incorporate feedback from Project Proposal}
+Section Author: Parth Thakkar\\\\
+I forgot to add division of labor between hardware and software component (what is performed in hardware and what is performed in the software). So here is the division of labor:\\
+
+In this project, the major task is writing drivers for RFID, and apart from that, there is not much hardware involved. The main hardware task is joining all the components on a breadboard with jumper wires, which I estimate to be around 5\% of the project. The remaining 95\% is software-related.\\
+
+Software handles most of the tasks in my project:
+\begin{enumerate}
+\item SPI driver
+\item RFID driver
+\item Rotary Encoder driver with GPIO interrupts
+\item Creating Huffman encoding and decoding
+\item Writing Application layer for BLE
+\end{enumerate}
+
+
+
+\textbf{GitHub repository URL:} \href{https://github.com/CU-ECEN-5823/ecen5823-courseproject-parthishere}{https://github.com/CU-ECEN-5823/ecen5823-courseproject-parthishere}
+
+\pagebreak
+\section{Update 2}
+
+\subsection{Updated Project Schedule}
+Section Author: Parth Thakkar\\\\
+\begin{table}[H]
+    \centering
+    \caption{Project Schedule}
+    \label{tab:schedule}
+    
+    \begin{tabular}{|p{2.5cm}|p{4cm}|p{4cm}|p{4cm}|}
+    \hline
+    Task & Student(s) Responsible & Target Completion Date & Completion Date \\
+    \hline
+    RFID Reader Subsystem implementation & Parth & EOD April 15 & April 14 \\\hline
+    Rotary Encoder Subsystem implementation & Parth & EOD April 17 & April 14 \\\hline
+    BLE Communication Subsystem implementation & Parth & EOD April 20 & April 20\\\hline
+    Data Compression Subsystem implementation & Parth & EOD April 22 & April 22\\\hline
+    Authentication Processing Subsystem implementation & Parth & EOD April 23 & EOD April 28 \\\hline
+    User Interface Subsystem implementation & Parth & EOD April 24 & EOD April 28\\\hline
+    Power Management Subsystem implementation & Parth & EOD April 25 & EOD April 25\\\hline
+    Integration of RFID Reader and Rotary Encoder Subsystems & Parth & April 27 & April 14\\\hline
+    Integration of BLE Communication and Data Compression Subsystems & Parth & EOD April 28 & April 26\\\hline
+    Main System Integration & Parth & EOD April 30 & EOD April 30\\\hline
+    Main System & Parth & EOD April 30 & EOD April 30\\\hline
+    Low Power Requirements & Parth & EOD May 1 & EOD April 30\\\hline
+    \hline
+    \end{tabular}
+    \end{table}
+\subsection{Status}
+Section Author: Parth Thakkar\\\\
+
+Over the past week, significant progress has been made in developing the compression algorithm and integrating Bluetooth services with the data that needs to be sent to the EFR Connect app. The implementation of Huffman encoding has been a major achievement, enabling efficient compression of the data before transmission. Huffman encoding assigns variable-length codes to characters based on their frequencies, building a binary tree called a Huffman tree. The compression process involves traversing the tree and replacing each character with its corresponding code, resulting in a compressed bit stream. Implementing Huffman encoding in C without using libraries was challenging, requiring the building of the Huffman tree, generating codes, and efficiently encoding the data. Despite the complexity, the algorithm has been successfully implemented and integrated into the system.\\
+In addition to the compression algorithm, substantial progress has been made in integrating various subsystems, including the Rotary Encoder, Bluetooth, and RFID, with the BLE stack. The Rotary Encoder subsystem allows for measuring angular position or rotation, providing valuable input data. The RFID subsystem enables reading RFID tags and extracting relevant information. The Bluetooth subsystem facilitates wireless communication between the device and the EFR Connect app. The successful integration of these subsystems with the BLE stack ensures seamless data transfer and communication. Currently, a button is used to read the RFID tag when pressed, and the rotary encoder data along with 4 bytes of data from the RFID tag is sent. The compressed bit stream, obtained through Huffman encoding, is then transmitted to the phone via the BLE stack, reducing the amount of data transmitted and improving efficiency.\\
+However, a major issue was encountered with the BLE stack. Which I will explain in the later section.
+\subsection{Design changes}
+Section Author: Parth Thakkar\\\\
+
+During the project proposal design phase, I encountered documentation about the Object Transfer Service (OTS). According to the documentation, the EFR32BG13 (Series 1) board does support L2CAP transfer, which is required for the Object Transfer Service. However, the OTS does not use the simple sl\_bt\_ble APIs. Instead, it relies on L2CAP transfer APIs to set up the service\\
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/slilicon_labs_documentation.png}
+    \caption{Error in the documentation ??}
+\end{figure}
+
+The following code snippets highlight the L2CAP transfer APIs needed for the Object Transfer Service:\\
+\begin{lstlisting}
+/***************************************************************************//**
+ *
+ * Restricted/experimental API. Contact Silicon Labs sales for more information.
+ *
+ * Send LE credit-based connection request.
+ *
+ ******************************************************************************/
+sl_status_t sl_bt_l2cap_coc_send_connection_request(uint8_t connection, uint16_t le_psm, 
+uint16_t mtu, uint16_t mps, uint16_t initial_credit);
+
+
+/***************************************************************************//**
+*
+* Restricted/experimental API. Contact Silicon Labs sales for more information.
+*
+* Send data to a L2CAP LE connection-oriented channel.
+******************************************************************************/
+sl_status_t sl_bt_l2cap_coc_send_data(uint8_t connection, uint16_t cid, 
+size_t data_len, const uint8_t* data);
+
+\end{lstlisting}
+
+Instead of using the Object Transfer Service (OTS), which relies on L2CAP transfer APIs not supported by the EFR32BG13 (Series 1) board, I have designed and implemented a custom Bluetooth Low Energy (BLE) service specifically tailored for sending RFID data. This custom service provides a reliable and efficient alternative to the OTS, ensuring compatibility with the EFR32BG13 board and seamless integration with the project's requirements.\\
+The custom service, named "Object Transfer Service," is identified by a unique UUID of 00000003-38c8-433e-87ec-652a2d136289. This UUID serves as a distinctive identifier for the service, allowing it to be easily discovered and accessed by the client application.
+Within the "Object Transfer Service," a characteristic named "Object Data" has been defined. This characteristic, identified by the UUID 00000004-38c8-433e-87ec-652a2d136289, is responsible for holding the RFID data that needs to be transmitted. The characteristic has a fixed length of 20 bytes, which is sufficient to accommodate the necessary RFID information.\\
+The "Object Data" characteristic supports two essential properties: read and indicate. The read property allows the client application to retrieve the current value of the characteristic, enabling it to access the RFID data stored within. The indicate property, on the other hand, enables the server to notify the client whenever the characteristic's value changes. This ensures that the client is promptly informed about any updates to the RFID data.
+
+\begin{table}[H]
+\centering
+\caption{Custom Service and Characteristic Details}
+\label{tab:custom_service}
+\begin{tabular}{|p{3cm}|p{8cm}|p{2cm}|p{4cm}|}
+\hline
+\textbf{Name} & \textbf{UUID} & \textbf{Length} & \textbf{Description} \\
+\hline
+Object Transfer Service & 00000003-38c8-433e-87ec-652a2d136289 & N/A & Custom service for sending RFID data over BLE. \\
+\hline
+Object Data Characteristic & 00000004-38c8-433e-87ec-652a2d136289 & 20 bytes & Characteristic that holds the RFID data to be transmitted. Supports read and indicate properties. \\
+\hline
+Object Data Descriptor & 2903 & 2 bytes & Descriptor that provides additional information about the Object Data Characteristic. Supports read and write operations. \\
+\hline
+\end{tabular}
+\end{table}
+
+
+\subsection{Challenges}
+Section Author: Parth Thakkar\\\\
+One of the main challenges faced this week was the implementation of Huffman encoding in C without the use of external libraries. Huffman encoding is a complex algorithm that requires several intricate steps, making it challenging to implement from scratch.
+The first challenge in implementing Huffman encoding is the creation of the Huffman tree. The Huffman tree is a binary tree that represents the variable-length codes assigned to each character based on its frequency of occurrence. Building the Huffman tree involves sorting the characters by their frequencies, creating leaf nodes for each character, and then repeatedly merging the two nodes with the lowest frequencies until a single root node is obtained. Implementing this process in C requires careful memory management and the use of appropriate data structures, such as arrays or linked lists, to store and manipulate the nodes efficiently.\\
+
+Furthermore, developing the decoding logic for Huffman encoding adds another layer of complexity. Decoding involves traversing the Huffman tree based on the received bit stream, starting from the root node and moving left or right based on the encountered bits until a leaf node is reached. The decoded character is then retrieved, and the process continues until the entire bit stream is processed. Implementing the decoding logic requires careful synchronization between the traversal of the Huffman tree and the reading of the bit stream, ensuring that the correct characters are decoded in the proper order.\\
+
+In addition to the challenges associated with Huffman encoding and decoding, I also encountered issues with the interfacing of the RFID reader. The current pin configuration for the RFID reader is causing conflicts with the display, leading to crashes. Resolving this issue requires changing pin assignments for RFID.
+
+\subsection{Updates}
+Section Author: Parth Thakkar\\\\
+
+First, I will explain how Huffman encoding works.\\
+Huffman coding is a lossless data compression algorithm. The idea is to assign variable-length codes to input characters, with the lengths of the assigned codes based on the frequencies of corresponding characters. The variable-length codes assigned to input characters are Prefix Codes, meaning the codes (bit sequences) are assigned in such a way that the code assigned to one character is not the prefix of the code assigned to any other character. This is how Huffman Coding ensures that there is no ambiguity when decoding the generated bitstream. Let us understand prefix codes with a counter example. Let there be four characters a, b, c, and d, and their corresponding variable-length codes be 00, 01, 0, and 1. This coding leads to ambiguity because the code assigned to c is the prefix of codes assigned to a and b. If the compressed bit stream is 0001, the decompressed output may be "cccd", "ccb", "acd", or "ab".\\
+Steps to build Huffman Tree:
+\begin{enumerate}
+\item Create a leaf node for each unique character and build a min heap of all leaf nodes (Min Heap is used as a priority queue. The value of the frequency field is used to compare two nodes in min heap. Initially, the least frequent character is at the root).
+\item Extract two nodes with the minimum frequency from the min heap.
+\item Create a new internal node with a frequency equal to the sum of the two nodes' frequencies. Make the first extracted node its left child and the other extracted node its right child. Add this node to the min heap.
+\item Repeat steps \#2 and \#3 until the heap contains only one node. The remaining node is the root node, and the tree is complete.
+\end{enumerate}
+Let us understand the algorithm with an example:
+\begin{table}[H]
+\begin{tabular}{|c|c|}
+\hline
+Character & Frequency \\
+\hline
+a & 5 \\
+b & 9 \\
+c & 12 \\
+d & 13 \\
+e & 16 \\
+f & 45 \\
+\hline
+\end{tabular}
+\end{table}
+Step 1: Build a min heap that contains 6 nodes where each node represents the root of a tree with a single node.
+Step 2: Extract two minimum frequency nodes from the min heap. Add a new internal node with frequency 5 + 9 = 14.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.4]{figures/step1.png}
+    \caption{Huffman Encoding Step 1}
+\end{figure}
+
+Now, the min heap contains 5 nodes where 4 nodes are roots of trees with a single element each, and one heap node is the root of a tree with 3 elements.
+\begin{table}[H]
+\begin{tabular}{|c|c|}
+\hline
+Character/Node & Frequency \\
+\hline
+c & 12 \\
+d & 13 \\
+Internal Node & 14 \\
+e & 16 \\
+f & 45 \\
+\hline
+\end{tabular}
+\end{table}
+Step 3: Extract two minimum frequency nodes from the heap. Add a new internal node with frequency 12 + 13 = 25.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.4]{figures/step2.png}
+    \caption{Huffman Encoding Step 2}
+\end{figure}
+
+Now, the min heap contains 4 nodes where 2 nodes are roots of trees with a single element each, and two heap nodes are roots of trees with more than one node.
+\begin{table}[H]
+\begin{tabular}{|c|c|}
+\hline
+Character/Node & Frequency \\
+\hline
+Internal Node & 14 \\
+e & 16 \\
+Internal Node & 25 \\
+f & 45 \\
+\hline
+\end{tabular}
+\end{table}
+Step 4: Extract two minimum frequency nodes. Add a new internal node with frequency 14 + 16 = 30.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.4]{figures/step3.png}
+    \caption{Huffman Encoding Step 3}
+\end{figure}
+
+\begin{table}[H]
+\begin{tabular}{|c|c|}
+\hline
+Character/Node & Frequency \\
+\hline
+Internal Node & 25 \\
+Internal Node & 30 \\
+f & 45 \\
+\hline
+\end{tabular}
+\end{table}
+Step 5: Extract two minimum frequency nodes. Add a new internal node with frequency 25 + 30 = 55.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.4]{figures/step4.png}
+    \caption{Huffman Encoding Step 4}
+\end{figure}
+Now, the min heap contains 2 nodes.
+\begin{table}[H]
+\begin{tabular}{|c|c|}
+\hline
+Character/Node & Frequency \\
+\hline
+f & 45 \\
+Internal Node & 55 \\
+\hline
+\end{tabular}
+\end{table}
+Step 6: Extract two minimum frequency nodes. Add a new internal node with frequency 45 + 55 = 100.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.4]{figures/step5.png}
+    \caption{Huffman Encoding Step 5}
+\end{figure}
+Now, the min heap contains only one node.
+\begin{table}[H]
+\begin{tabular}{|c|c|}
+\hline
+Character/Node & Frequency \\
+\hline
+Internal Node & 100 \\
+\hline
+\end{tabular}
+\end{table}
+Since the heap contains only one node, the algorithm stops here.
+Steps to print codes from Huffman Tree:
+Traverse the tree formed starting from the root. Maintain an auxiliary array. While moving to the left child, write 0 to the array. While moving to the right child, write 1 to the array. Print the array when a leaf node is encountered.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.4]{figures/step6.png}
+    \caption{Huffman Encoding Step 6}
+\end{figure}
+The codes are as follows:
+\begin{table}[H]
+\begin{tabular}{|c|c|}
+\hline
+Character & Code-word \\
+\hline
+f & 0 \\
+c & 100 \\
+d & 101 \\
+a & 1100 \\
+b & 1101 \\
+e & 111 \\
+\hline
+\end{tabular}
+\end{table}
+
+
+
+
+    \hyperlink{http://en.wikipedia.org/wiki/Huffman_coding}{Reference}
+
+    \subsubsection{Explanation of Huffman API}
+
+    \begin{enumerate}
+        \item \texttt{MinHeapNode} structure:
+        \begin{itemize}
+        \item This structure represents a node in the Huffman tree.
+        \item It contains the following fields:
+        \begin{itemize}
+        \item \texttt{data}: The character associated with the node.
+        \item \texttt{freq}: The frequency of the character.
+        \item \texttt{left} and \texttt{right}: Pointers to the left and right child nodes.
+        \end{itemize}
+        \end{itemize}
+        \item \texttt{MinHeap} structure:
+        \begin{itemize}
+            \item This structure represents a min-heap, which is used to build the Huffman tree.
+            \item It contains the following fields:
+            \begin{itemize}
+                \item \texttt{size}: The current size of the min-heap.
+                \item \texttt{capacity}: The maximum capacity of the min-heap.
+                \item \texttt{array}: An array of pointers to \texttt{MinHeapNode} structures.
+            \end{itemize}
+        \end{itemize}
+        
+        \item \texttt{newNode} function:
+        \begin{itemize}
+            \item This function allocates memory for a new \texttt{MinHeapNode} and initializes its fields with the provided character and frequency.
+            \item It returns a pointer to the newly created node.
+        \end{itemize}
+        
+        \item \texttt{createMinHeap} function:
+        \begin{itemize}
+            \item This function creates a new \texttt{MinHeap} with the specified capacity.
+            \item It allocates memory for the \texttt{MinHeap} structure and the array of \texttt{MinHeapNode} pointers.
+            \item It initializes the \texttt{size} to 0 and returns a pointer to the created min-heap.
+        \end{itemize}
+        
+        \item \texttt{swapMinHeapNode} function:
+        \begin{itemize}
+            \item This utility function swaps two \texttt{MinHeapNode} pointers in the min-heap.
+        \end{itemize}
+        
+        \item \texttt{minHeapify} function:
+        \begin{itemize}
+            \item This function maintains the min-heap property by comparing a node with its children and swapping if necessary.
+            \item It ensures that the node with the minimum frequency is at the top of the heap.
+        \end{itemize}
+        
+        \item \texttt{isSizeOne} function:
+        \begin{itemize}
+            \item This utility function checks if the size of the min-heap is 1.
+        \end{itemize}
+        
+        \item \texttt{extractMin} function:
+        \begin{itemize}
+            \item This function removes and returns the \texttt{MinHeapNode} with the minimum frequency from the min-heap.
+            \item It replaces the root node with the last node in the heap and calls \texttt{minHeapify} to restore the min-heap property.
+        \end{itemize}
+        
+        \item \texttt{insertMinHeap} function:
+        \begin{itemize}
+            \item This function inserts a new \texttt{MinHeapNode} into the min-heap.
+            \item It adds the node to the end of the heap and moves it up the tree by comparing its frequency with its parent's frequency until the min-heap property is satisfied.
+        \end{itemize}
+        
+        \item \texttt{buildMinHeap} function:
+        \begin{itemize}
+            \item This function builds a min-heap from an array of \texttt{MinHeapNode} pointers.
+            \item It starts from the last non-leaf node and calls \texttt{minHeapify} on each node to establish the min-heap property.
+        \end{itemize}
+        
+        \item \texttt{printArr} function:
+        \begin{itemize}
+            \item This utility function prints an array of integers.
+        \end{itemize}
+        
+        \item \texttt{isLeaf} function:
+        \begin{itemize}
+            \item This function checks if a given \texttt{MinHeapNode} is a leaf node (i.e., has no children).
+        \end{itemize}
+        
+        \item \texttt{createAndBuildMinHeap} function:
+        \begin{itemize}
+            \item This function creates a min-heap from an array of characters and their frequencies.
+            \item It allocates memory for the min-heap, creates \texttt{MinHeapNode} instances for each character-frequency pair, and builds the min-heap using the \texttt{buildMinHeap} function.
+        \end{itemize}
+        
+        \item \texttt{buildHuffmanTree} function:
+        \begin{itemize}
+            \item This function builds the Huffman tree from the given array of characters and frequencies.
+            \item It creates a min-heap using the \texttt{createAndBuildMinHeap} function.
+            \item It repeatedly extracts the two nodes with the minimum frequencies, creates a new internal node with the sum of their frequencies, and inserts the new node back into the min-heap until only one node remains, which is the root of the Huffman tree.
+        \end{itemize}
+        
+        \item \texttt{printCodes} function:
+        \begin{itemize}
+            \item This recursive function prints the Huffman codes for each character by traversing the Huffman tree.
+            \item It assigns '0' to the left edge and '1' to the right edge and recursively traverses the tree.
+            \item When a leaf node is encountered, it prints the character and its corresponding Huffman code.
+        \end{itemize}
+        
+        \item \texttt{HuffmanCodes} function:
+        \begin{itemize}
+            \item This is the main function that combines all the steps to build the Huffman tree and print the Huffman codes.
+            \item It calls the \texttt{buildHuffmanTree} function to construct the Huffman tree.
+            \item It then calls the \texttt{printCodes} function to print the Huffman codes for each character.
+        \end{itemize}
+        
+        \item \texttt{createInputArrays} function:
+        \begin{itemize}
+            \item This function takes an array of unsigned characters, its length, and pointers to store the distinct values, their frequencies, and the size of the distinct values.
+            \item It counts the frequency of each byte value in the input array and creates separate arrays for distinct values and their frequencies.
+        \end{itemize}
+        
+        \item \texttt{storeCodes} function:
+        \begin{itemize}
+            \item This recursive function stores the Huffman codes in an array of strings.
+            \item It traverses the Huffman tree and builds the code for each character by appending '0' for left edges and '1' for right edges.
+            \item When a leaf node is encountered, it allocates memory for the code string and stores it in the \texttt{codes} array.
+        \end{itemize}
+        
+        \item \texttt{getHuffmanCodes} function:
+        \begin{itemize}
+            \item This function returns an array of Huffman codes as binary strings.
+            \item It allocates memory for the \texttt{codes} array and calls the \texttt{storeCodes} function to populate it with the Huffman codes.
+        \end{itemize}
+        
+        \item \texttt{createBitStream} function:
+        \begin{itemize}
+            \item This function creates a bit stream from the original array and Huffman codes.
+            \item It calls the \texttt{createInputArrays} function to get the distinct values and their frequencies.
+            \item It builds the Huffman tree using the \texttt{buildHuffmanTree} function and obtains the Huffman codes using the \texttt{getHuffmanCodes} function.
+            \item It then iterates over the original array and replaces each character with its corresponding Huffman code, creating a bit stream.
+        \end{itemize}
+        \end{enumerate}
+
+\subsection{Test Plan}
+Section Author: Parth Thakkar\\\\
+
+Use different Card to read the data and send data to EFR connect app 
+
+Make differet known data to compress to huffmand encoding and seeing the bit stream (if it is working of not)
+
+trying to decode what is the bit stream And what we get as the output 
+
+The objective of this test plan is to ensure the correctness, efficiency, and reliability of the Huffman encoding implementation. The tests will cover various aspects of the project, including the construction of the Huffman tree, encoding, decoding, and handling of different input scenarios.
+\subsubsection{Test Case 1: Huffman Tree Construction}
+\begin{itemize}
+\item Description: Test the construction of the Huffman tree from a given set of characters and their frequencies.
+\item Input: A set of characters and their corresponding frequencies.
+\item Expected Output: A correctly constructed Huffman tree that adheres to the Huffman coding principles.
+\item Procedure:
+\begin{enumerate}
+\item Provide a set of characters and their frequencies as input to the Huffman tree construction function.
+\item Verify that the resulting Huffman tree is correctly structured, with nodes containing the expected frequencies and characters.
+\item Ensure that the tree satisfies the Huffman coding properties, such as the lowest frequency characters being at the deepest levels.
+\end{enumerate}
+\end{itemize}
+\begin{figure}[H]
+    \centering
+    
+    \includegraphics[scale=0.2]{figures/test_huffman_tree.png}
+    \caption{Huffman Tree Test}
+\end{figure}
+\subsubsection{Test Case 2: Encoding}
+\begin{itemize}
+\item Description: Test the encoding of input data using the constructed Huffman tree.
+\item Input: A string of characters to be encoded.
+\item Expected Output: The encoded bitstream representing the input data.
+\item Procedure:
+\begin{enumerate}
+\item Provide a string of characters as input to the encoding function.
+\item Verify that the encoding process correctly traverses the Huffman tree and generates the expected bitstream.
+\item Ensure that the encoded bitstream is properly formatted and matches the expected output.
+\end{enumerate}
+\end{itemize}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/test_encoding.png}
+    \caption{Huffman Encoding}
+\end{figure}
+\subsubsection{Test Case 3: Decoding}
+\begin{itemize}
+\item Description: Test the decoding of encoded bitstream using the Huffman tree.
+\item Input: An encoded bitstream.
+\item Expected Output: The decoded string of characters.
+\item Procedure:
+\begin{enumerate}
+\item Provide an encoded bitstream as input to the decoding function.
+\item Verify that the decoding process correctly traverses the Huffman tree and reconstructs the original string of characters.
+\item Ensure that the decoded string matches the expected output.
+\end{enumerate}
+\end{itemize}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/test_decoding.png}
+    \caption{Huffman Decoding}
+\end{figure}
+\subsubsection{Test Case 4: Error Handling}
+\begin{itemize}
+\item Description: Test the handling of error scenarios, such as invalid input or corrupted bitstream.
+\item Input: Invalid or corrupted input data.
+\item Expected Output: Appropriate error messages or handling mechanisms.
+\item Procedure:
+\begin{enumerate}
+\item Provide invalid or corrupted input data to the encoding and decoding functions.
+\item Verify that the implementation gracefully handles the error scenarios and provides appropriate error messages or executes the defined error handling mechanisms.
+\item Ensure that the program does not crash or produce unexpected results in the presence of errors.
+\end{enumerate}
+\end{itemize}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/test_error_huffman.png}
+    \caption{Error check in Huffman code}
+\end{figure}
+\subsubsection{Test Execution Flow Chart}
+
+
+
+The test execution flow chart in Figures illustrates the sequence of test case execution. The tests should be performed in the order of Huffman tree construction, encoding, decoding, and error handling to ensure a logical progression and coverage of all aspects of the implementation.
+\subsubsection{Expected Results}
+The expected results for each test case are as follows:
+\begin{itemize}
+\item Test Case 1: The Huffman tree is correctly constructed, adhering to the Huffman coding principles.
+\item Test Case 2: The input data is accurately encoded into the expected bitstream.
+\item Test Case 3: The encoded bitstream is successfully decoded back into the original string of characters.
+\item Test Case 4: Error scenarios are properly handled, with appropriate error messages or handling mechanisms executed.
+\end{itemize}
+
+\subsubsection{Output stream of Huffman encoding}
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.4]{figures/huffman_stream.png}
+    \caption{Output Huffman Encoding}
+\end{figure}
+
+Which is right for the huffman encoding for the stream of TAG ID(0x07 is encoder value and 0x01 is authenticate status).\\
+
+And i was able to see the output of scanned Tag id on EFR Connect app
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/efrconnet.png}
+    \caption{EFR connect}
+\end{figure}
+
+
+
+
+\subsection{Incorporate feedback from Project Proposal}
+Section Author: Parth Thakkar\\\\
+
+The feedback received from the project proposal has already been addressed and incorporated in Update 1. There was no further feedback or suggestions provided for Update 1. \\\\
+\textbf{GitHub repository URL:} \href{https://github.com/CU-ECEN-5823/ecen5823-courseproject-parthishere}{https://github.com/CU-ECEN-5823/ecen5823-courseproject-parthishere}
+
+\section{Final Report}
+\subsection{Status}
+Section Author: Parth Thakkar\\\\
+
+In the final week of the project, the focus was on the successful integration of all the subsystems and the completion of the remaining tasks. The RFID reader subsystem, rotary encoder subsystem, BLE communication subsystem, and data compression subsystem were seamlessly integrated into a cohesive authentication system. The integration process involved careful coordination and testing to ensure that each component functioned effectively and communicated reliably with the others. The successful integration marked a significant milestone in the project, as it brought together the various elements to create a fully functional system.\\
+The user interface development was also a key aspect of the final stage. The user interface was designed to provide a user-friendly and intuitive experience for interacting with the authentication system. It incorporated features such as displaying the authentication status, presenting relevant information on the LCD screen, and providing visual feedback through LED indicators. The user interface underwent thorough testing to ensure its responsiveness, clarity, and ease of use. The development of a well-designed user interface enhanced the overall usability and practicality of the authentication system.\\
+Throughout the project, low power consumption was important. Optimization techniques were employed to minimize energy usage and extend battery life. The system was designed to efficiently manage power by utilizing sleep modes and waking up only when necessary, such as during RFID tag detection or rotary encoder interaction. The power management subsystem was carefully implemented and tested to ensure that the system could operate reliably on a limited power supply. The successful optimization of power consumption demonstrated the system's potential for long-term deployment in real-world scenarios.
+\subsection{Final Updated Schedule}
+Section Author: Parth Thakkar\\\\
+
+\begin{table}[H]
+    \centering
+    \caption{Final Update Schedule}
+    \label{tab:schedule}
+    
+    \begin{tabular}{|p{2.5cm}|p{4cm}|p{4cm}|p{4cm}|}
+    \hline
+    Task & Student(s) Responsible & Target Completion Date & Completion Date \\
+    \hline
+    RFID Reader Subsystem implementation & Parth & EOD April 15 & April 14 \\\hline
+    Rotary Encoder Subsystem implementation & Parth & EOD April 17 & April 14 \\\hline
+    BLE Communication Subsystem implementation & Parth & EOD April 20 & April 20\\\hline
+    Data Compression Subsystem implementation & Parth & EOD April 22 & April 22\\\hline
+    Authentication Processing Subsystem implementation & Parth & EOD April 23 & April 28 \\\hline
+    User Interface Subsystem & Parth & EOD April 24 & April 28\\\hline
+    Power Management Subsystem & Parth & EOD April 25 &  April 25\\\hline
+    Integration of RFID Reader and Rotary Encoder & Parth & EOD April 27 & April 14\\\hline
+    Integration of BLE Communication and Data Compression & Parth & EOD April 28 & April 26\\\hline
+    Main System Integration & Parth & EOD April 30 & April 30\\\hline
+    Main System & Parth & EOD April 30 & April 30\\\hline
+    Low Power Requirements & Parth & EOD May 1 & April 30\\\hline
+    \hline
+    \end{tabular}
+    \end{table}
+
+\subsection{Requirements Completion}
+Section Author: Parth Thakkar\\\\
+
+\begin{table}[H]
+	\centering 
+	\begin{tabular}{| l | c |   }
+		\hline
+		\textbf{Requirements}&\textbf{Completion}\\\hline
+        The system shall comprise a pair of EFR32BG13&\ding{52}\\
+        \hline
+        Server shall host an MFRC522 RFID reader module and a rotary encoder.&\ding{52}\\
+        \hline
+        The server shall employ Huffman encoding for data compression.&\ding{52}\\\hline
+        The server shall establish a secure connection through bonding.&\ding{52}\\\hline
+        The server code shall be optimized for low energy consumption.&\ding{52}\\\hline
+        The client shall receive the compressed authentication data from the server.&\ding{52}\\\hline
+        The Server shall display the authentication and other information on the LCD.&\ding{52}\\\hline
+        client decompress the received data using Huffman decoding &\ding{55}\\\hline
+\hline\hline
+	\end{tabular}
+	\caption{Requirements Completion}
+	\label{filterspecs}
+\end{table}
+
+The requirements completion table provides an overview of the project's progress and the status of each requirement. Most of the requirements have been successfully fulfilled, as indicated by the checkmark (\ding{52}) symbol.\\
+The system comprises a pair of EFR32BG13 boards, with the server hosting an MFRC522 RFID reader module and a rotary encoder. The server employs Huffman encoding for efficient data compression and establishes a secure connection through bonding. The server code has been optimized for low energy consumption, utilizing sleep modes and waking up only when necessary to conserve power. The client successfully receives the compressed authentication data from the server, and the server displays the authentication status and other relevant information on the LCD.
+However, the requirement for the client to decompress the received data using Huffman decoding has not been implemented on the EFR32BG13 board, as indicated by the cross (\ding{55}) symbol. The main reason for not implementing the decompression algorithm on the EFR board is due to time constraints and the complexity of developing an efficient and memory-optimized solution.\\
+During the project, I have successfully implemented a decompression algorithm on a Linux machine, demonstrating the ability to decompress the Huffman-encoded data stream. However, porting this algorithm to the EFR board posed significant challenges. The initial attempt at implementing the decompression algorithm on the EFR board resulted in high space complexity, as a large number of nodes (approximately 512,000) were preallocated to construct the Huffman tree. This approach aimed to simplify the decompression process but led to stack overflow issues on the resource-constrained EFR board.\\
+To overcome this challenge, a more efficient and memory-optimized decompression algorithm would need to be developed specifically for the EFR board. This would involve careful consideration of the board's limited memory resources and the need to minimize the memory footprint of the decompression process. Due to the time constraints of the project, it was not feasible to fully optimize and integrate the decompression algorithm on the client-side EFR board.\\
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/final_report/encoded.png}
+    \caption{Encoded un-efficient bit stream}
+\end{figure}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/final_report/decoded.png}
+    \caption{Decoding the un-efficient bit stream}
+\end{figure}
+
+
+
+
+
+\subsection{Low power performance}
+Section Author: Parth Thakkar\\\\
+
+The rotary encoder was configured to generate an interrupt whenever a rotation was detected. Similarly, the RFID reader module was set up to trigger an interrupt when an RFID tag was detected. By utilizing interrupts, the system could remain in a low-power state until an event of interest occurred, eliminating unnecessary wake-ups and conserving energy.\\
+
+specifically for RFID I have used Hard reset instead of soft sleep inbuilt in the MFRC522, Why? Well making MFRC522 go in to hard sleep takes time to wake up but it is more efficient than soft sleep inbuilt in th MFRC522 to wake up the MFRC522 we need to send pulse on reset pin of the MFRC522.\\
+
+To validate the low power performance of the authentication system, extensive testing and measurements were conducted. The average current consumption of the system was measured under different operating conditions, including when not connected to BLE and during active RFID detection and data transmission. The results showed that the system achieved an average current consumption of around 240 uA in the EM3 sleep mode, with peak currents of 6.8 mA during RFID data processing in the EM0 mode.\\
+
+Based on these measurements, it was estimated that the authentication system could operate on a 1000 mAh battery for approximately 4200 hours, or roughly 5 months, without requiring a battery replacement. This longevity demonstrates the effectiveness of the low power optimizations implemented in the project.\\
+
+
+here is the diagram for Energy consumption and timing:
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/final_report/block_diagram_sleep.png}
+    \caption{EFR connect}
+\end{figure}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/final_report/peak.png}
+    \caption{Peak Current (Instantaneous Current)}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/final_report/rfid.png}
+    \caption{Timing for RFID reading and Authentication}
+\end{figure}
+
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/final_report/without_connection.png}
+    \caption{Current when there is no connection established}
+\end{figure}
+
+
+
+\subsection{Updates}
+Section Author: Parth Thakkar\\\\
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.3]{figures/final_report/pins.png}
+    \caption{PIN change}
+\end{figure}
+
+
+For this week I needed to integrate all the pieces, Also I solved one major issue which was found in the MFRC522. About the error which I was facing witht the SPI intergration with the display, I was using USART1 for interfacing RFID so when I was enabling display . Send RFID data was responded by the Display as display was using just normal USART trasnfer and there was no effect of Slave selcet as I assume the due to it was using normal SPI transfer we were not able to control the slave select for the Display how ever I tried different apporaches like deselcting RFID slave select through USART1(keep this thing in mind that I have using RFID slave select as it is reletive to the next error) and enablind disabling display or RFID was not working display was trasnmiiting the data first to RFID was basically blocked in this case\\
+One of the major challenges faced during the integration phase was the SPI integration between the MFRC522 RFID module and the display. Initially, the RFID module was interfaced using USART1, while the display utilized normal USART transfer. However, when enabling the display, the RFID data was being responded to by the display, indicating a conflict in the SPI communication. It was assumed that the lack of proper slave select control for the display was the root cause of this issue.\\
+
+Several approaches were attempted to resolve the SPI conflict, including deselecting the RFID slave select through USART1 and enabling/disabling the display or RFID module. However, these attempts did not yield the desired results, and the display continued to transmit data to the RFID module, effectively blocking its functionality.
+As a potential solution, the pin configuration for the USART interface was modified. The RFID module was connected to USART2 for SPI driver functionality, and the slave select pin was pulled down to ground to permanently select the RFID module. However, despite numerous iterations of pin changes for USART2, the issue persisted. Attempts were also made to switch to USART0, but this configuration also failed to resolve the problem and resulted in the loss of logging functionality due to USART0 being used for logging purposes.\\
+
+After extensive troubleshooting, the RFID module was reconnected to USART1, with the slave select pin defined in the USART configuration. Surprisingly, this configuration started working again. Further investigation revealed that toggling the slave select pin before reading or writing data to the RFID module was necessary for proper communication. Consequently, a dedicated pin was allocated for the slave select functionality. \emojismile \emojismile \\ 
+
+During the project proposal design phase, I encountered documentation about the Object Transfer Service (OTS). According to the documentation, the EFR32BG13 (Series 1) board does support L2CAP transfer, which is required for the Object Transfer Service. However, the OTS does not use the simple sl\_bt\_ble APIs. Instead, it relies on L2CAP transfer APIs to set up the service\\
+
+For data communication, a custom format was employed to compress the necessary information into 6 bytes. The first four bytes represented the unique tag ID associated with each RFID tag. The fifth byte contained the rotary encoder data, indicating the position or value of the rotary encoder. The last byte served as a flag, with 0x01 indicating successful authentication and 0x00 indicating authentication failure. This compressed data format allowed for efficient transmission of the essential authentication information over the BLE connection.(Bonding Works the same was as the Assignment 9.)\\
+
+Despite the challenges encountered, the integration of the various subsystems progressed steadily. The RFID reader, rotary encoder, BLE communication, and data compression components were successfully combined, enabling the authentication system to function as intended. The resolution of the SPI integration issue marked a significant milestone in the development process.\\
+
+
+\subsection{Test Plan}
+Section Author: Parth Thakkar\\\\
+The test plan for the authentication system aims to validate the functionality, reliability, and security of the implemented features. The following test cases will be executed to ensure the system meets the specified requirements:
+\subsubsection{Data Compression}
+\begin{itemize}
+\item Test Case 1: Huffman encoding
+\begin{itemize}
+\item Description: Verify that the Huffman encoding algorithm correctly compresses the authentication data.
+\item Steps:
+\begin{enumerate}
+\item Generate sample authentication data, including the RFID tag UID, rotary encoder value, and authentication status.
+\item Apply Huffman encoding to the sample data.
+\item Compare the compressed data with the expected output.
+\end{enumerate}
+\item Expected Result: The Huffman encoding algorithm should accurately compress the authentication data, reducing its size.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/final_report/test_huffman.png}
+    \caption{Test for Huffman encoding}
+\end{figure}
+
+\end{itemize}
+\end{itemize}
+\subsubsection{BLE Communication}
+\begin{itemize}
+\item Test Case 2: BLE connection establishment
+\begin{itemize}
+\item Description: Verify that the BLE connection can be successfully established between the server and client devices.
+\item Steps:
+\begin{enumerate}
+\item Power on the server and client devices.
+\item Initiate the BLE connection from the client device.
+\item Check if the connection is successfully established.
+\end{enumerate}
+\item Expected Result: The server and client devices should establish a stable BLE connection.
+\end{itemize}
+\item Test Case 3: Data transmission over BLE
+\begin{itemize}
+    \item Description: Verify that the compressed authentication data can be transmitted from the server to the client device via BLE.
+    \item Steps:
+    \begin{enumerate}
+        \item Establish a BLE connection between the server and client devices.
+        \item Trigger the authentication process on the server device.
+        \item Check if the compressed authentication data is successfully transmitted to the client device.
+    \end{enumerate}
+    \item Expected Result: The compressed authentication data should be transmitted from the server to the client device without any loss or corruption.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/final_report/authenticated_value.png}
+    \caption{Data stream on app when authenticated}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/final_report/wrong_encoder_value_app.png}
+    \caption{Data Stream on app when not authenicated}
+\end{figure}
+
+\textbf{Predefined value for encoder is set to 7 in my case}
+
+
+\end{itemize}
+\subsubsection{Authentication Process}
+\begin{itemize}
+\item Test Case 4: Successful authentication
+\begin{itemize}
+\item Description: Verify that the system can successfully authenticate a user with a valid RFID tag and rotary encoder value.
+\item Steps:
+\begin{enumerate}
+\item Present a valid RFID tag to the reader.
+\item Set the rotary encoder to the correct value associated with the tag.
+\item Initiate the authentication process.
+\item Check if the system grants access and displays the appropriate message.
+\end{enumerate}
+\item Expected Result: The system should successfully authenticate the user and grant access.
+\begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.2]{figures/final_report/authenicated.jpg}
+    \caption{Test for Huffman encoding}
+\end{figure}
+
+\end{itemize}
+\item Test Case 5: Failed authentication
+\begin{itemize}
+    \item Description: Verify that the system denies access for an invalid RFID tag or incorrect rotary encoder value.
+    \item Steps:
+    \begin{enumerate}
+        \item Present an invalid RFID tag or set the rotary encoder to an incorrect value.
+        \item Initiate the authentication process.
+        \item Check if the system denies access and displays the appropriate error message.
+    \end{enumerate}
+    \item Expected Result: The system should deny access for an invalid authentication attempt.
+    \begin{figure}[H]
+        \centering
+        \includegraphics[scale=0.2]{figures/final_report/not_authenticated.jpg}
+        \caption{Test for Huffman encoding}
+    \end{figure}
+    
+\end{itemize}
+\end{itemize}
+\subsubsection{User Interface}
+\begin{itemize}
+\item Test Case 6: LCD display functionality
+\begin{itemize}
+\item Description: Verify that the LCD display correctly shows the authentication status and relevant information.
+\item Steps:
+\begin{enumerate}
+\item Perform various authentication scenarios (successful and failed attempts).
+\item Check if the LCD display accurately reflects the authentication status and displays the appropriate messages.
+\end{enumerate}
+\item Expected Result: The LCD display should provide clear and accurate information about the authentication status and relevant details.
+\item 
+\end{itemize}
+
+
+\end{itemize}
+\subsubsection{Power Management}
+\begin{itemize}
+\item Test Case 7: Low power consumption
+\begin{itemize}
+\item Description: Verify that the system achieves low power consumption by utilizing sleep modes effectively.
+\item Steps:
+\begin{enumerate}
+\item Measure the power consumption of the system during idle periods and active authentication processes.
+\item Compare the power consumption measurements with the expected values.
+\end{enumerate}
+\item Expected Result: The system should demonstrate low power consumption, with minimal current draw during idle periods and efficient power management during active operations.
+\item From the Project proposal I proposed around 5 mA of current in the authentication process and around 2.8uA of current when sleeping in EM2. Output result are quite similar and was expected.
+\end{itemize}
+\end{itemize}
+
+\subsubsection{Updated Test Plan from Project Proposal}
+Compared to the test plan outlined in the project proposal, the following updates have been made:
+\begin{itemize}
+\item The test cases for RFID functionality have been expanded to include both tag detection and data reading.
+\item A test case for rotary encoder rotation detection has been added to validate the functionality of the rotary encoder subsystem.
+\item The data compression test case now specifically focuses on Huffman encoding, ensuring the correct compression of authentication data.
+\item The BLE communication test cases have been updated to include connection establishment and data transmission over BLE.
+\item The authentication process test cases have been refined to cover both successful and failed authentication scenarios.
+\item A test case for LCD display functionality has been added to validate the user interface aspect of the system.
+\item The power management test case has been updated to verify the low power consumption achieved through effective utilization of sleep modes.
+\end{itemize}
+
+\subsection{Distribution of Work}
+
+Section Author: Parth Thakkar\\
+\begin{table}[H]
+\centering
+\begin{tabular}{|l|l|}
+\hline
+\textbf{File} & \textbf{Contributor} \\
+\hline
+ble.c/h & Parth \\
+\hline
+MFRC522.c/h & Parth \\
+\hline
+huffman.c/h & Parth \\
+\hline
+schedular.c/h & Parth \\
+\hline
+app.c/h & Parth \\
+\hline
+oscillators.c/h & Parth \\
+\hline
+spi.c/h & Parth \\
+\hline
+irq.h/irq.c & Parth \\
+\hline
+\end{tabular}
+\caption{Distribution of Work}
+\label{tab:distribution_of_work}
+\end{table}
+
+
+
+\subsection{What was learned}
+Section Author: Parth Thakkar\\\\
+One of the key lessons I learned was the importance of proper design and planning before diving into the implementation phase. By creating a well-structured block diagram for the Huffman encoding algorithm, I was able to develop the algorithm with relative ease and clarity. This experience reinforced the significance of investing time in the design process to streamline the subsequent development efforts. Additionally, I encountered and overcame the intricacies of the Slave Select bug, which taught me the importance of being mindful of potential pitfalls and the need for thorough debugging skills. Moreover, I developed a deep appreciation for the power of low power consumption techniques and the real-life applicability of the project. Implementing the RFID driver posed its own set of challenges, but through perseverance and a willingness to learn, I successfully navigated through the complexities. Overall, this project has equipped me with invaluable experience in compression algorithms, driver development, and debugging strategies, all of which will serve as a strong foundation for future projects and professional growth.\\
+
+\textbf{GitHub repository URL:} \href{https://github.com/CU-ECEN-5823/ecen5823-courseproject-parthishere}{https://github.com/CU-ECEN-5823/ecen5823-courseproject-parthishere}
+
+\pagebreak
+
+
+\hrule
+
+
+
+
+
+
+%---------------------------------------------------------------------------
+\end{document}
+-

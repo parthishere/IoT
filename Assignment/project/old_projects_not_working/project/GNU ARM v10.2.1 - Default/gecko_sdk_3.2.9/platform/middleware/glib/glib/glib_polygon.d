@@ -1,0 +1,12 @@
+gecko_sdk_3.2.9/platform/middleware/glib/glib/glib_polygon.o: \
+ ../gecko_sdk_3.2.9/platform/middleware/glib/glib/glib_polygon.c \
+ /home/parth/Work/All_Data/university/IoT_ECEN5823/Assignment/project/project/gecko_sdk_3.2.9/platform/common/toolchain/inc/sl_gcc_preinclude.h \
+ /home/parth/Work/All_Data/university/IoT_ECEN5823/Assignment/project/project/gecko_sdk_3.2.9/platform/middleware/glib/em_types.h \
+ ../gecko_sdk_3.2.9/platform/middleware/glib/glib/glib.h \
+ ../gecko_sdk_3.2.9/platform/middleware/glib/glib/glib_color.h \
+ /home/parth/Work/All_Data/university/IoT_ECEN5823/Assignment/project/project/gecko_sdk_3.2.9/platform/middleware/glib/dmd/dmd.h
+/home/parth/Work/All_Data/university/IoT_ECEN5823/Assignment/project/project/gecko_sdk_3.2.9/platform/common/toolchain/inc/sl_gcc_preinclude.h:
+/home/parth/Work/All_Data/university/IoT_ECEN5823/Assignment/project/project/gecko_sdk_3.2.9/platform/middleware/glib/em_types.h:
+../gecko_sdk_3.2.9/platform/middleware/glib/glib/glib.h:
+../gecko_sdk_3.2.9/platform/middleware/glib/glib/glib_color.h:
+/home/parth/Work/All_Data/university/IoT_ECEN5823/Assignment/project/project/gecko_sdk_3.2.9/platform/middleware/glib/dmd/dmd.h:

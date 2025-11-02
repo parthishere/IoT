@@ -1,0 +1,241 @@
+Coding to the Metal
+
+1) There are cases where we want to examine individual bits in a variable and take 
+an action in response to each bit that is set, and independantly from other bits being
+set.
+
+2) There are cases where we want to examine individual bits in a variable and take a single 
+action in response to 1 bit being set.
+
+The folowing code examples illustrate the wrong way, and the right way to code solutions
+for these cases.
+
+
+
+
+
+***********************************************************************
+The wrong way:
+***********************************************************************
+
+// ---------------------------------------------
+// 1- Examine individual bits.
+// 2- Take action in response to whether each bit of
+//    interest is set or cleared. 
+// ---------------------------------------------
+LETIMER0_IRQ() {
+
+	int flags;
+
+    // 1- Determine the source of the interrupt(s)
+    // Hardware often presents multiple bits set to software. Possible values could be:
+    // 0b0010, or
+    // 0b0100, or
+    // 0b0110
+    //
+    // Let's say that this call returned both UF and COMP1, that value would be 0x6 
+    // or in binary 0b0110 - Both UF and COMP1 are set.
+	flags = LETIMER_IntGetEnabled(); 
+
+    // 2- Clear the source of the interrupts
+	LETIMER_ClearInt(flags);
+
+    // 3- Handle each interrupt condition
+    // What we want to have happen is to call function0() if UF is set, and
+    // call function1() if COMP1 is set.
+    //
+    // What actually happens:
+    // Because we coded this as a nested if-else-if construct, what happens is that 
+    // because the UF bit is set, we call function0() and even though COMP1 is set
+    // we don't call function1() because of the nested if-else-if. That is a bug. 
+	if (flags & LETIMER_IF_UF) {
+  
+	  function0();
+  
+	} else if (flags & LETIMER_IF_COMP1) {
+
+	  function1();
+	
+	}
+	
+	
+	// Also wrong: What happens here if flags == 0x06? Is either function0() or
+	// function1() called?
+	if (flags == LETIMER_IF_UF) {
+  
+	  function0();
+  
+	} 
+	
+	if (flags == LETIMER_IF_COMP1) {
+
+	  function1();
+	
+	}	
+
+
+} // LETIMER0_IRQ()
+
+
+
+
+// Imagine that when getNextEvent() is called, both the myEventUF and myEventCOMP1 bits are set.
+// Let's say
+//    myEventUF = 0b0001
+// myEventCOMP1 = 0x0010
+//
+// and prior to calling getNextEvent(), both of these bits are set = 0b0011, in myEvents
+
+// Scheduler private data structure
+uint32_t myEvents; // each bit in this variable holds the presence or absence of an event
+
+// ---------------------------------------------
+// Examine our private scheduler data structure and return 1 event to the caller
+// 1- Examine individual bits
+// 2- Select 1 bit to act on, leaving the remaining bits unchanged
+// ---------------------------------------------
+uint32_t getNextEvent() {
+
+uint32_t    eventToReturn = 0;
+
+// What we want to have happen is to inspect 1 bit and if set, return that event to the
+// caller, clear that bit in myEvents and return, leaving the remaining bits set in 
+// myEvents
+//
+// What actually happens:
+// This first if () evaluates to true and so we set eventToReturn=myEventUF and
+// clear the myEventUF bit in myEvents. Then the next if condition evaluates to true and
+// we set eventToReturn=myEventCOMP1 to the caller, clear myEventCOMP1 in myEvents and return.
+// Thus loosing the myEventUF event.
+if (myEvents & myEventUF) {
+
+   eventToReturn  = myEventUF; // select event to return
+   myEvents      ^= myEventUF; // clear the event in our private data structure
+
+}
+
+if (myEvents & myEventCOMP1) {
+
+   eventToReturn  = myEventCOMP1; // select event to return
+   myEvents      ^= myEventCOMP1; // clear the event in our private data structure
+   
+}
+
+return (eventToReturn); // return 1 event to the caller
+
+} // getNextEvent()
+
+
+
+
+
+***********************************************************************
+The right way:
+***********************************************************************
+
+// ---------------------------------------------
+// 1- Examine individual bits.
+// 2- Take action in response to whether each bit of
+//    interest is set or cleared. 
+// ---------------------------------------------
+LETIMER0_IRQ() {
+
+	int flags;
+
+    // 1- Determine the source of the interrupt(s)
+    // Hardware often presents multiple bits set to software. Possible values could be:
+    // 0b0010, or
+    // 0b0100, or
+    // 0b0110
+    //
+    // Let's say that this call returned both UF and COMP1, that value would be 0x6 
+    // or in binary 0b0110 - Both UF and COMP1 are set.
+	flags = LETIMER_IntGetEnabled(); 
+
+    // 2- Clear the source of the interrupts
+	LETIMER_ClearInt(flags);
+
+    // 3- Handle each interrupt condition
+    // What we want to have happen is call function0() if UF is set, and
+    // call function1() if COMP1 is set.
+    //
+    // When each individual bit in a variable can control a response, then look at each
+    // bit with a free-standing if (not a nested if). This code would call both
+    // function0() and function1(), which is what we would want:
+    // ==>> Taking action in response to each individual bit being set or clear.
+	if (flags & LETIMER_IF_UF) {
+  
+	  function0();
+  
+	}
+	
+	if (flags & LETIMER_IF_COMP1) {
+
+	  function1();
+	
+	}
+
+} // LETIMER0_IRQ()
+
+
+
+
+// Imagine that when getNextEvent() is called, both the myEventUF and myEventCOMP1 bits are set.
+// Let's say
+//    myEventUF = 0b0001
+// myEventCOMP1 = 0x0010
+//
+// and prior to calling getNextEvent(), both of these bits are set = 0b0011, in myEvents
+
+// Scheduler private data structure
+uint32_t myEvents; // each bit in this variable holds the presence or absence of an event
+
+// ---------------------------------------------
+// Examine our private scheduler data structure and return 1 event to the caller
+// 1- Examine individual bits
+// 2- Select 1 bit to act on, leaving the remaining bits unchanged
+// ---------------------------------------------
+uint32_t getNextEvent() {
+
+uint32_t    eventToReturn = 0;
+
+// What we want to have happen is to inspect 1 bit and if set, return that event to the
+// caller, clear that bit in myEvents and return, leaving the remaining bits set in 
+// myEvents
+//
+// What we want to do in this case is progressively look at (search) each bit until we
+// find one that is set, and then act on that 1 bit, leaving the other bits in myEvents
+// variable alone. A nested if-else-if is appropriate. This "search 1 bit at a time" 
+// approach is applying a priority scheme to the bits, because if statements closer to the
+// top get "priority" over those if statements further down.
+//
+// ==>> So this code returns the myEventUF to the caller, and clears the UF bit in myEvents,
+//      leaving the COMP1 bit to be processed on the next call to getNextEvent(). 
+if (myEvents & myEventUF) {
+
+   // found myEventUF set
+    eventToReturn  = myEventUF; // select event to return
+    myEvents      ^= myEventUF; // clear the event in our private data structure
+
+} else if (myEvents & myEventCOMP1) {
+
+   // found myEventCOMP1
+   eventToReturn  = myEventCOMP1; // select event to return
+   myEvents      ^= myEventCOMP1; // clear the event in our private data structure
+   
+}
+
+return (eventToReturn); // return 1 event to the caller
+
+} // getNextEvent()
+
+
+
+
+
+
+
+
+
+
+

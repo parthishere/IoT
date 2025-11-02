@@ -1,0 +1,49 @@
+\contentsline {figure}{\numberline {1}{\ignorespaces Hardware block diagram}}{9}{figure.1}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Software Block diagram For Client}}{10}{figure.2}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Software Block diagram For Server}}{11}{figure.3}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Energy modes}}{11}{figure.4}%
+\contentsline {figure}{\numberline {5}{\ignorespaces User Interface}}{13}{figure.5}%
+\contentsline {figure}{\numberline {6}{\ignorespaces User Interface}}{14}{figure.6}%
+\contentsline {figure}{\numberline {7}{\ignorespaces User Interface}}{21}{figure.7}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Clock wise signal coming from Rotary Encoder}}{21}{figure.8}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Counter Clock Signal coming from Rotary encoder}}{22}{figure.9}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Pinout}}{22}{figure.10}%
+\contentsline {figure}{\numberline {11}{\ignorespaces MFRC request function}}{23}{figure.11}%
+\contentsline {figure}{\numberline {12}{\ignorespaces MFRC\_Auth\ function}}{24}{figure.12}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Driver initialize and usage}}{26}{figure.13}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Testing Flowchart}}{28}{figure.14}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Reading Version}}{28}{figure.15}%
+\contentsline {figure}{\numberline {16}{\ignorespaces Error Flowchart}}{28}{figure.16}%
+\contentsline {figure}{\numberline {17}{\ignorespaces Error}}{28}{figure.17}%
+\contentsline {figure}{\numberline {18}{\ignorespaces Tag read}}{29}{figure.18}%
+\contentsline {figure}{\numberline {19}{\ignorespaces Crosscheck}}{29}{figure.19}%
+\contentsline {figure}{\numberline {20}{\ignorespaces Tag read from Phone app}}{30}{figure.20}%
+\contentsline {figure}{\numberline {21}{\ignorespaces Clock wise +2}}{32}{figure.21}%
+\contentsline {figure}{\numberline {22}{\ignorespaces Clock wise +4}}{33}{figure.22}%
+\contentsline {figure}{\numberline {23}{\ignorespaces Counter Clock wise -2}}{35}{figure.23}%
+\contentsline {figure}{\numberline {24}{\ignorespaces Counter Clock wise -4}}{36}{figure.24}%
+\contentsline {figure}{\numberline {25}{\ignorespaces Error in the documentation ??}}{39}{figure.25}%
+\contentsline {figure}{\numberline {26}{\ignorespaces Huffman Encoding Step 1}}{42}{figure.26}%
+\contentsline {figure}{\numberline {27}{\ignorespaces Huffman Encoding Step 2}}{42}{figure.27}%
+\contentsline {figure}{\numberline {28}{\ignorespaces Huffman Encoding Step 3}}{43}{figure.28}%
+\contentsline {figure}{\numberline {29}{\ignorespaces Huffman Encoding Step 4}}{43}{figure.29}%
+\contentsline {figure}{\numberline {30}{\ignorespaces Huffman Encoding Step 5}}{44}{figure.30}%
+\contentsline {figure}{\numberline {31}{\ignorespaces Huffman Encoding Step 6}}{44}{figure.31}%
+\contentsline {figure}{\numberline {32}{\ignorespaces Huffman Tree Test}}{48}{figure.32}%
+\contentsline {figure}{\numberline {33}{\ignorespaces Huffman Encoding}}{48}{figure.33}%
+\contentsline {figure}{\numberline {34}{\ignorespaces Huffman Decoding}}{49}{figure.34}%
+\contentsline {figure}{\numberline {35}{\ignorespaces Error check in Huffman code}}{49}{figure.35}%
+\contentsline {figure}{\numberline {36}{\ignorespaces Output Huffman Encoding}}{50}{figure.36}%
+\contentsline {figure}{\numberline {37}{\ignorespaces EFR connect}}{51}{figure.37}%
+\contentsline {figure}{\numberline {38}{\ignorespaces Encoded un-efficient bit stream}}{54}{figure.38}%
+\contentsline {figure}{\numberline {39}{\ignorespaces Decoding the un-efficient bit stream}}{55}{figure.39}%
+\contentsline {figure}{\numberline {40}{\ignorespaces EFR connect}}{55}{figure.40}%
+\contentsline {figure}{\numberline {41}{\ignorespaces Peak Current (Instantaneous Current)}}{56}{figure.41}%
+\contentsline {figure}{\numberline {42}{\ignorespaces Timing for RFID reading and Authentication}}{56}{figure.42}%
+\contentsline {figure}{\numberline {43}{\ignorespaces Current when there is no connection established}}{57}{figure.43}%
+\contentsline {figure}{\numberline {44}{\ignorespaces PIN change}}{57}{figure.44}%
+\contentsline {figure}{\numberline {45}{\ignorespaces Test for Huffman encoding}}{59}{figure.45}%
+\contentsline {figure}{\numberline {46}{\ignorespaces Data stream on app when authenticated}}{60}{figure.46}%
+\contentsline {figure}{\numberline {47}{\ignorespaces Data Stream on app when not authenicated}}{61}{figure.47}%
+\contentsline {figure}{\numberline {48}{\ignorespaces Test for Huffman encoding}}{62}{figure.48}%
+\contentsline {figure}{\numberline {49}{\ignorespaces Test for Huffman encoding}}{63}{figure.49}%

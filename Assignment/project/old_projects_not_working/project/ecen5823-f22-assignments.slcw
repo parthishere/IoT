@@ -1,0 +1,6 @@
+---
+label: "ecen5823-f22-assignments"
+project:
+- id: "main"
+  path: "project.slcp"
+  output: "."

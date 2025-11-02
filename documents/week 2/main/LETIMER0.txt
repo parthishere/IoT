@@ -1,0 +1,139 @@
+// Author: dave sluiter
+//   Date: 1/8/2021
+//
+// A simple/partial SystemVerilog implementation of what LETIMER0 could 
+// look like.
+
+module letimer (
+
+
+    // ------------------------------------------------------
+	// inputs 
+	// ------------------------------------------------------
+	input  logic  	    clk,        // the clock, this would be LFACLK_letimer(n)
+    input  logic        resetn,     // async reset 
+
+    // from some CPU writable CSR registers
+    // CMD: 
+    input  logic        cmd_start,  // 1 cycle pulse to start counting
+    input  logic        cmd_stop,   // 1 cycle pulse to stop counting
+    // CTRL: 
+    input  logic [1:0]  repMode,    // repeat mode bits
+    input  logic        comp0top,   // controls how reload works, a static value from CSR bit
+
+    // from CSR registers
+    input  logic        register_write_enable, // a 1 cycle pulse to write a register
+    input  logic [7:0]  register_address,      // register address to access
+    input  logic [15:0] register_write_data,   // register data to write
+    
+    // ------------------------------------------------------
+    // outputs 
+    // ------------------------------------------------------
+    // CPU accessible register outputs, these would go to a read-back mux 
+    output logic [15:0] counter,    // 0x0C, counter output, feeds the read path to the CPU
+    output logic [15:0] comp0,      // 0x10, compare register0 output, feeds the read path to the CPU
+    output logic [15:0] comp1,      // 0x14, compare register1 output, feeds the read path to the CPU
+
+    // interrupt flags (set bits)
+    output logic        uf_set_flag,     // used to set LETIMER0_IF[UF]
+    output logic        comp0_set_flag,  // used to set LETIMER0_IF[COMP0]
+    output logic        comp1_set_flag   // used to set LETIMER0_IF[COMP1]
+    
+   );
+   
+   
+   // ------------------------------------------------------
+   // declarations
+   // ------------------------------------------------------
+   
+   // flip-flops
+   logic                enable; // flop for enable
+   
+   
+   
+   // ------------------------------------------------------
+   // flip flops
+   // ------------------------------------------------------
+   
+   always_ff @ (posedge clk or negedge resetn) begin
+   
+      if (~resetn) begin
+      
+         enable        <= 1'b0;
+         
+         counter[15:0] <= 'd0;
+         comp0[15:0]   <= 'd0; // comp0/top
+         comp1[15:0]   <= 'd0;
+      
+      end else begin 
+      
+         // enable flop, stop takes priority over start
+         if (cmd_stop)
+            enable <= 1'b0; // clear
+         else if (cmd_start)
+            enable <= 1'b1; // start
+         
+         // counter
+         if (enable) begin
+            if (counter[15:0] != 16'h0000)
+               counter[15:0] <= counter[15:0] - 2'b01; // decrement  (repMode[1:0] == 2'b00)
+            else if (repMode[1:0] == 2'b00) begin      // we're in repeat mode
+               if (comp0top)
+                   counter[15:0] <= comp0[15:0];       // reload with comp0/top value
+                else if (~comp0top)
+                   counter[15:0] <= 16'hFFFF;          // reload with all 1's
+            end else if (repMode[1:0] == 2'b01) begin
+                   counter[15:0] <= counter[15:0];     // oneshot mode so hold
+                   // the other 2 cases of repMode[1:0] are not code
+            end // end - else (if repMode == 2'01)
+         end else begin
+            // CPU writing, only allowed when not running (i.e. not enabled) 
+            if ((register_write_enable) && (register_address[7:0] == 8'h0C))
+            counter[15:0] <= register_write_data[15:0];
+         end
+         
+         // comp0, CPU writing
+         if ((register_write_enable) && (register_address[7:0] == 8'h10))
+            comp0[15:0] <= register_write_data[15:0];
+         
+         // comp1, CPU writing
+         if ((register_write_enable) && (register_address[7:0] == 8'h14))
+            comp1[15:0] <= register_write_data[15:0];
+            
+      end // else 
+   
+   
+   end // always_ff
+   
+
+
+   // ------------------------------------------------------
+   // combinational logic
+   // ------------------------------------------------------
+
+   always_comb begin
+   
+      // undeflow interrupt flag
+      if (counter[15:0] == 16'h0000)
+         uf_set_flag = 1'b1; // set LETIMER0_IF[UF] 
+      else
+         uf_set_flag = 1'b0;
+         
+      // comp0 interrupt flag
+      if (counter[15:0] == comp0[15:0])
+         comp0_set_flag = 1'b1; // set LETIMER0_IF[COMP0] 
+      else
+         comp0_set_flag = 1'b0;
+         
+      // comp1 interrupt flag
+      if (counter[15:0] == comp1[15:0])
+         comp1_set_flag = 1'b1; // set LETIMER0_IF[COMP1] 
+      else
+         comp1_set_flag = 1'b0;
+   
+   end // always_comb
+
+
+endmodule // letimer
+
+
